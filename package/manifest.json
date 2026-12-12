@@ -1,11 +1,10 @@
 {
   "name": "Apex_Camos",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/GabanKillasta/Apex-Camos",
   "description": "Adds 452 locally selectable camo patterns for weapons, pilots and Titans. Requires UnifiedUnlocks.",
   "dependencies": [
     "r2ion-Ion-1.31.900008",
-    "Gaban_killasta-Large_Profile_Config_Fix-1.0.1",
-    "Gaban_killasta-UnifiedUnlocks-1.6.1"
+    "Gaban_killasta-UnifiedUnlocks-1.6.2"
   ]
 }

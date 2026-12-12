@@ -1,11 +1,16 @@
 {
   "package": "Apex_Camos",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 283,
-      "sha256": "64fd13136620852546e016e0c62a0c8d30f4972ba07f5a29794d3b5a98f24908"
+      "bytes": 489,
+      "sha256": "9f76096ac3c1effc102009da22d559cb1f142a26622328335c2fa2d759998388"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3034,
+      "sha256": "7c534fa8c69dead18ab098dc630d3498e2e5b2b95d4bbc535527aeb5be5bc666"
     },
     {
       "path": "icon.png",
@@ -16,6 +21,11 @@
       "path": "licenses/NorthstarMods-MIT.txt",
       "bytes": 1068,
       "sha256": "28495422c9eb66888afb82c46b0c1294930e866d4648aaa0e43ee4dde442fddb"
+    },
+    {
+      "path": "licenses/ProfileConfigFix-MinHook.txt",
+      "bytes": 4446,
+      "sha256": "4f21f857550d7be854da6ea5f2da4e6775ca4e3fbb535e4f3d961c47d0bf3335"
     },
     {
       "path": "licenses/RSX-AGPL-3.0.txt",
@@ -29,8 +39,13 @@
     },
     {
       "path": "manifest.json",
-      "bytes": 388,
-      "sha256": "b04c6c45d24e997b6413693a63e56da17a6b1ea097ebd6d2856299f53396dc15"
+      "bytes": 335,
+      "sha256": "28566150dba903ca4db567f0deaae21e5951e847d756c0a0140014ca91a9ade1"
+    },
+    {
+      "path": "mod.json",
+      "bytes": 8531,
+      "sha256": "e61e781db84df5ddbb273f61b8e7cc6ba8aaf8c13b77c048d683002604977a5d"
     },
     {
       "path": "mod/scripts/vscripts/_items.nut",
@@ -61,11 +76,6 @@
       "path": "mod/scripts/vscripts/uu_cosmetics.gnut",
       "bytes": 45521,
       "sha256": "f0f989645c4def657225c13c85512f494af915f7a1c7b2d057cf56f7d12999a1"
-    },
-    {
-      "path": "mod.json",
-      "bytes": 8531,
-      "sha256": "59020597748d9df1d18ae3116a9f7122daefb56d1eeee209f18d50855b8dbd88"
     },
     {
       "path": "paks/apex_snow_0193.rpak",
@@ -463,9 +473,9 @@
       "sha256": "aebfe656595bbc74ae3bcceee3f2657e8d5905091248f5fa0e83ac587ef2184b"
     },
     {
-      "path": "README.md",
-      "bytes": 1921,
-      "sha256": "3add2bc32bd789b2dc75dc65b2c10949a7028885c54842cd6bcbe731210738c0"
+      "path": "plugins/ProfileConfigFix.dll",
+      "bytes": 183296,
+      "sha256": "abbb96e9bd65481443e67b7f50586843bac83b77f61ecffb648af09a286664de"
     },
     {
       "path": "sources/APEX-CATALOG.json",
@@ -476,6 +486,11 @@
       "path": "sources/APEX-TEXTURE-SOURCES.md",
       "bytes": 3636,
       "sha256": "9b73904faac213e8b7b78dffae9bebbad593305412796eb402660b439c243571"
+    },
+    {
+      "path": "sources/PROFILE-CONFIG-FIX.md",
+      "bytes": 1106,
+      "sha256": "361dc6a1d069328898413c64e2b490db279ced8b4ff91b70b3d91e2bb0118527"
     }
   ]
 }
