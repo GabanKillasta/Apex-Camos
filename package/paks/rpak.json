@@ -1,0 +1,7 @@
+{
+  "Preload": {
+    "apx_camos_config.rpak": true,
+    "apx_camo_extra.rpak": true
+  },
+  "Postload": {}
+}

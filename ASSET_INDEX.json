@@ -1,0 +1,481 @@
+{
+  "package": "Apex_Camos",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 108,
+      "sha256": "2ca06f59ba163599c2eec69806298c0e7d5363589ea06745d1899990012e916b"
+    },
+    {
+      "path": "icon.png",
+      "bytes": 124808,
+      "sha256": "7937714050b354f40468d9e2cd91fa65df11d266aef1f65e526fb3c9d965232a"
+    },
+    {
+      "path": "licenses/NorthstarMods-MIT.txt",
+      "bytes": 1068,
+      "sha256": "28495422c9eb66888afb82c46b0c1294930e866d4648aaa0e43ee4dde442fddb"
+    },
+    {
+      "path": "licenses/RSX-AGPL-3.0.txt",
+      "bytes": 35184,
+      "sha256": "6f1e622c82a380075843bb084a7ec3b1f1d12a4a02526d75e78b0924a860aa75"
+    },
+    {
+      "path": "licenses/UnifiedUnlocksRender-MIT.txt",
+      "bytes": 1070,
+      "sha256": "4281f93998d2ade0b12e322f753c67d186045f88dd4e0b85316cbd7971166c7a"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 388,
+      "sha256": "932e84dd8f0049f290bac02fce77ea94b40b7dd4048e144c48674cd76e46154f"
+    },
+    {
+      "path": "mod/scripts/vscripts/_items.nut",
+      "bytes": 424366,
+      "sha256": "e618689ce748b4e01ed26d3956c4e5581f451c3c2ce93a16f283feec8a4b506e"
+    },
+    {
+      "path": "mod/scripts/vscripts/sh_menu_models.gnut",
+      "bytes": 127629,
+      "sha256": "d3bff0fe5ed12e5ca650035399be558fef98a4b6cca4b58872f34b8620b9aa43"
+    },
+    {
+      "path": "mod/scripts/vscripts/ui/menu_edit_camo.nut",
+      "bytes": 46761,
+      "sha256": "89f00fe5be5d2112a759e9fe0e8be3ac4bf1c140c3a5f58c7cbee9a38168c4e1"
+    },
+    {
+      "path": "mod/scripts/vscripts/ui/menu_edit_loadout_pilot.nut",
+      "bytes": 19900,
+      "sha256": "a778e44685d8b3ef840ee91e102681c31e61c3a517b38f8ab1b950d2bae9adbe"
+    },
+    {
+      "path": "mod/scripts/vscripts/ui/menu_edit_loadout_titan.nut",
+      "bytes": 26259,
+      "sha256": "efe8001b17594d2b718a8b496d2d85f5c5d0750904759838709525a14d1f374a"
+    },
+    {
+      "path": "mod/scripts/vscripts/uu_cosmetics.gnut",
+      "bytes": 45521,
+      "sha256": "f0f989645c4def657225c13c85512f494af915f7a1c7b2d057cf56f7d12999a1"
+    },
+    {
+      "path": "mod.json",
+      "bytes": 8531,
+      "sha256": "c5bac56719d086ae13285d2e02c5f2f19c8a8acbec06c56fe4be173af1e42811"
+    },
+    {
+      "path": "paks/apex_snow_0193.rpak",
+      "bytes": 87749,
+      "sha256": "2042af4a1484cccb0bafb90b04ba755f206bc9baa901fe02438816a4b1c4f4d3"
+    },
+    {
+      "path": "paks/apex_snow_0194.rpak",
+      "bytes": 87749,
+      "sha256": "51ee7d67c4cbcacbb8e80afec2de26a634f53c1ec8e607b5fddd376803647f77"
+    },
+    {
+      "path": "paks/apex_snow_0195.rpak",
+      "bytes": 87749,
+      "sha256": "af71d8517cc4e7137f3ebc507327d9aa6f2f643ffc7f85e5d3b8adf7a8e23d75"
+    },
+    {
+      "path": "paks/apex_snow_0196.rpak",
+      "bytes": 87749,
+      "sha256": "e2855288aebbb3361a277ae278480ac4c48d6ed581f2e3d51cca82db1e9b5e7a"
+    },
+    {
+      "path": "paks/apex_snow_0197.rpak",
+      "bytes": 87749,
+      "sha256": "605f4428c44df3871f24cd9843bc69d8603732a8e68bc26b289f56a763850d4a"
+    },
+    {
+      "path": "paks/apex_snow_0198.rpak",
+      "bytes": 87749,
+      "sha256": "cebe49ff2b6ef332cf7e93f6a9569c857053eb86249d79ca4ebb73a7581a28a8"
+    },
+    {
+      "path": "paks/apex_snow_0199.rpak",
+      "bytes": 87749,
+      "sha256": "35d1eec9d191908bb7993b22730e5b25905508f9ef60bff240ed5f5235a1f83f"
+    },
+    {
+      "path": "paks/apex_snow_0200.rpak",
+      "bytes": 87749,
+      "sha256": "55a34518df06c0092f87ba93ba479c20ff69c9c0cc351662dfbd752f16483cde"
+    },
+    {
+      "path": "paks/apex_snow_0201.rpak",
+      "bytes": 87749,
+      "sha256": "790ead408d6b7d9973b54a11405fbb0c03c091ba8c4a7ea7d018d60d181f6689"
+    },
+    {
+      "path": "paks/apex_snow_0202.rpak",
+      "bytes": 87749,
+      "sha256": "551cbef71cbe7a3dc9c592c2fd7ce476d5247e4778df924032645695e8179509"
+    },
+    {
+      "path": "paks/apex_snow_0203.rpak",
+      "bytes": 87749,
+      "sha256": "11ef0e8752dcff684572461bb17fc89192a203e9fcf1af300e2d92050c5c2228"
+    },
+    {
+      "path": "paks/apex_snow_0204.rpak",
+      "bytes": 87749,
+      "sha256": "11ac2a9f91e3ae605f1e8af21e1a42b61875c1db615e507c8bca4642b436c9db"
+    },
+    {
+      "path": "paks/apex_snow_0205.rpak",
+      "bytes": 87749,
+      "sha256": "eccb9b6e282a70db5c8a32ced69bc9938508871c608cf732590c687b71a2ae19"
+    },
+    {
+      "path": "paks/apex_snow_0206.rpak",
+      "bytes": 87749,
+      "sha256": "ec241646b59fcac0a3a6caa813e5a012aa0d46c147f2090a7393bb7fd21b2969"
+    },
+    {
+      "path": "paks/apex_snow_0207.rpak",
+      "bytes": 87749,
+      "sha256": "0a687c04d04dee795c2cb42b901670fe88403a86e797e625bf7670b5286f5212"
+    },
+    {
+      "path": "paks/apex_snow_0208.rpak",
+      "bytes": 87749,
+      "sha256": "9caf7ec88807585e8b8f1e5a7ab5ec89a412aab516fc020f5462ab5b1abe1a4c"
+    },
+    {
+      "path": "paks/apex_snow_0209.rpak",
+      "bytes": 87749,
+      "sha256": "6fc1bcc781a2f1cf1a5aaa73e12107526782ffde334c9b0356ed704163a87cdb"
+    },
+    {
+      "path": "paks/apex_snow_0210.rpak",
+      "bytes": 87749,
+      "sha256": "415b1b95bb31fa6c7bc2c0c89cb4d043f6d88aa2dde143cddd2408b2f39c4c65"
+    },
+    {
+      "path": "paks/apex_snow_0211.rpak",
+      "bytes": 87749,
+      "sha256": "0dcb30b3a697d114b08409d6ad5a20c36741b4af28dc460aa32101cde62b848b"
+    },
+    {
+      "path": "paks/apex_snow_0212.rpak",
+      "bytes": 87749,
+      "sha256": "b715bc989b4eb8894cff50d315b94d0faf9141b8bdbc0050a7b83c908970b551"
+    },
+    {
+      "path": "paks/apex_snow_0213.rpak",
+      "bytes": 87749,
+      "sha256": "240d65b1e3946aedd57a4c81742fc74414aa9284c15aa81cf3bbdcef9eb08aeb"
+    },
+    {
+      "path": "paks/apex_snow_0214.rpak",
+      "bytes": 87749,
+      "sha256": "0e4384f34d408279f7bb9c290cd19d71326f46313a5393a31e60c989bd13f792"
+    },
+    {
+      "path": "paks/apex_snow_0215.rpak",
+      "bytes": 87749,
+      "sha256": "4b3a9c285baea73486aad11c950daaf1e1bf8a8ca8f68653a30eafe02f6e825a"
+    },
+    {
+      "path": "paks/apex_snow_0216.rpak",
+      "bytes": 87749,
+      "sha256": "ceb361a3727f553923ecc954c0c2bd0aab57ee9286ea72e53f2461b854b94e48"
+    },
+    {
+      "path": "paks/apex_snow_0217.rpak",
+      "bytes": 87749,
+      "sha256": "5a7937767ebe0d65417551e168881f6da8d9ac66c51ad4dc48186b22d9bde618"
+    },
+    {
+      "path": "paks/apex_snow_0218.rpak",
+      "bytes": 87749,
+      "sha256": "749e30319f7e2b1cb5ea3b1ad46f6bd65eecdd2a16d238f3a9b87e6fa440f505"
+    },
+    {
+      "path": "paks/apex_snow_0219.rpak",
+      "bytes": 87749,
+      "sha256": "f45008f89ca9662356eb07725200f36da74636075fb5e04667b17a0113333666"
+    },
+    {
+      "path": "paks/apex_snow_0220.rpak",
+      "bytes": 87749,
+      "sha256": "9739fd883a5345408174ec0f3292f3e5c15916143975bda155120fab6a20fee7"
+    },
+    {
+      "path": "paks/apex_snow_0221.rpak",
+      "bytes": 87749,
+      "sha256": "bca694f8f0cfe439ff380b735201aae6bac8a464c99f8abd5f86845eb3282f19"
+    },
+    {
+      "path": "paks/apex_snow_0222.rpak",
+      "bytes": 87749,
+      "sha256": "c7d0780c3f1a3328341cda2675e5c26a93bd1cab3315cb70f032aa52e389783c"
+    },
+    {
+      "path": "paks/apex_snow_0223.rpak",
+      "bytes": 87749,
+      "sha256": "881e2440c8bf544ca377a9843f65a3f9ff0052f6e2a8b05eb61af7edd440488d"
+    },
+    {
+      "path": "paks/apex_snow_0224.rpak",
+      "bytes": 87749,
+      "sha256": "3666989d58296fed8ae90c9712487de0c6d2610e6e56b849e111a77cd57a7e7e"
+    },
+    {
+      "path": "paks/apex_snow_0225.rpak",
+      "bytes": 87749,
+      "sha256": "0f135f44f49e1b29543938ce7b39d43ba7dc16a1d024aa76f17216ddbb7d9656"
+    },
+    {
+      "path": "paks/apex_snow_0226.rpak",
+      "bytes": 87749,
+      "sha256": "8da3949d887d8512f1ac5606a8771368561f9a65aefc1edbf850c45f9b0d3d67"
+    },
+    {
+      "path": "paks/apex_snow_0227.rpak",
+      "bytes": 87749,
+      "sha256": "5c3c6c4b7a393ab9c267430ee750cbe6fdd33e323e3f312100064b450dcfd6d7"
+    },
+    {
+      "path": "paks/apex_snow_0228.rpak",
+      "bytes": 87749,
+      "sha256": "b91c7a84878e05c9cc82b448f10488652e1c1d1acb5b936cd3b7966fe8283b7c"
+    },
+    {
+      "path": "paks/apex_snow_0229.rpak",
+      "bytes": 87749,
+      "sha256": "721490e5433da42487fb602e73a36f819a32dcbeed9e0b6eea2b71db2eaa4550"
+    },
+    {
+      "path": "paks/apex_snow_0230.rpak",
+      "bytes": 87749,
+      "sha256": "a595f04802df3ad5f0fa123efddbe1b237c1bb52d320e35d2aa3710cbcc7781f"
+    },
+    {
+      "path": "paks/apex_snow_0231.rpak",
+      "bytes": 87749,
+      "sha256": "cbd50b034d5e56a5c7bdd54977c51eadcdd587812f00eb59830682c400a9c42b"
+    },
+    {
+      "path": "paks/apex_snow_0232.rpak",
+      "bytes": 87749,
+      "sha256": "2954443bcd4d7fd5be7e6b93f517606a5f31d1819147e02f7017cbaaf8e35139"
+    },
+    {
+      "path": "paks/apex_snow_0234.rpak",
+      "bytes": 87749,
+      "sha256": "212e855fce514363c28e08415579a5d5e2453ed9a0ac5667b49eeb18b47be2a1"
+    },
+    {
+      "path": "paks/apex_snow_0235.rpak",
+      "bytes": 87749,
+      "sha256": "fc3b817c315e7b9a7034ba15d5d16d59dd41f2a7ebada91803911e09df26e829"
+    },
+    {
+      "path": "paks/apex_snow_0236.rpak",
+      "bytes": 87749,
+      "sha256": "ef945251bb1b29f3d35ae37a7e1fb88378d65ee77b22b7a4471359d57b166363"
+    },
+    {
+      "path": "paks/apex_snow_0237.rpak",
+      "bytes": 87749,
+      "sha256": "ef5a574d3514afe1499839bfed407d476d81f5f567618b451b5f12178025686c"
+    },
+    {
+      "path": "paks/apex_snow_0238.rpak",
+      "bytes": 87749,
+      "sha256": "58bb4451575ac704a7670f880b6334e33c42e30f8bc22d737ea174eebf4a3068"
+    },
+    {
+      "path": "paks/apex_snow_0239.rpak",
+      "bytes": 87749,
+      "sha256": "207ed3d865b68c80b7c403fe0202073061ab4ce48132abfee92f04cdf89c2c81"
+    },
+    {
+      "path": "paks/apex_snow_0240.rpak",
+      "bytes": 87749,
+      "sha256": "d79c74af048c9287238ca41eb15a0db2b558088e6eefe071908d55063b3accc6"
+    },
+    {
+      "path": "paks/apex_snow_0241.rpak",
+      "bytes": 87749,
+      "sha256": "71f98313e72f709eb4107b7e46311fdea0360f7e012690c9463e735ad529b821"
+    },
+    {
+      "path": "paks/apex_snow_0242.rpak",
+      "bytes": 87749,
+      "sha256": "5858441ff4af9091f1eb5a040c5fa0e4bf828aa00896cf7a19fb5b4eda8244a2"
+    },
+    {
+      "path": "paks/apex_snow_0243.rpak",
+      "bytes": 87749,
+      "sha256": "b231f2067444aa5ee72d0f02ebff6b362fe098eb5e03789c4c2fa99b30efb18b"
+    },
+    {
+      "path": "paks/apex_snow_0244.rpak",
+      "bytes": 87749,
+      "sha256": "bc02d6d885d86a5e0166783d0b9e284156cdf194199771f9f65e7689908e61ef"
+    },
+    {
+      "path": "paks/apex_snow_0245.rpak",
+      "bytes": 87749,
+      "sha256": "a150ffb5dec89751554a71877a76dfef545b42def19733f050d6ffedd3816a5a"
+    },
+    {
+      "path": "paks/apex_snow_0272.rpak",
+      "bytes": 87749,
+      "sha256": "11a2f46d764716b09d349477162657beb46bbcf662eab3d8f88ca225693b641c"
+    },
+    {
+      "path": "paks/apex_snow_0274.rpak",
+      "bytes": 87749,
+      "sha256": "441a42acf1e47d1261b63177c9bfb9b1b15095a843322c161ee3e1972240bcc2"
+    },
+    {
+      "path": "paks/apex_snow_0279.rpak",
+      "bytes": 87749,
+      "sha256": "1bb23d2b78a39740a212aeda961cd9ed9c4ad832cdb04447f3543f18a04aa639"
+    },
+    {
+      "path": "paks/apex_snow_0293.rpak",
+      "bytes": 87749,
+      "sha256": "3687a8d37bc384d12124e3325e92c13bb4c6ff2f59ae8ca10662081a48a8887a"
+    },
+    {
+      "path": "paks/apex_snow_0304.rpak",
+      "bytes": 87749,
+      "sha256": "6c97a6f428ce7915da6bad46c00a454823daa1ef1e622dc748cb40e8200392f8"
+    },
+    {
+      "path": "paks/apex_snow_0441.rpak",
+      "bytes": 87749,
+      "sha256": "69a45f58b12eb30767fd4883b86b9a103c54b2a645bfc6d06c0238e5fb1e6205"
+    },
+    {
+      "path": "paks/apex_snow_0493.rpak",
+      "bytes": 87749,
+      "sha256": "76bce40ad2dbd776fd2ab5ea0d9cc06d08d7e8a99e82c0eb417d8a226e7ec92b"
+    },
+    {
+      "path": "paks/apex_snow_0506.rpak",
+      "bytes": 87749,
+      "sha256": "bf4d779e11dfd875cdaeae1f875c6092d4fdfd0fe545a1bc715819e1712e1249"
+    },
+    {
+      "path": "paks/apex_snow_0532.rpak",
+      "bytes": 87749,
+      "sha256": "a3b23989c930d9db06cf6cf8c9921bd26cd158a3ca560b4074644dfe3152f5fc"
+    },
+    {
+      "path": "paks/apex_snow_0539.rpak",
+      "bytes": 87749,
+      "sha256": "42f923f50ef68e9ecc8b8d8e182cf7d5b871901f7d0972129a11fcacd8399935"
+    },
+    {
+      "path": "paks/apex_snow_0582.rpak",
+      "bytes": 87749,
+      "sha256": "813412b6ddbbaf6b1893f5492e35ccf214619adf2b1fc334557875571c5bb333"
+    },
+    {
+      "path": "paks/apex_snow_0586.rpak",
+      "bytes": 87749,
+      "sha256": "9f5b2f171b86f802d53a81e57ab6d6fb7468293b5684e3a3918ec7365c6e6130"
+    },
+    {
+      "path": "paks/apx_camo_extra.rpak",
+      "bytes": 33984692,
+      "sha256": "6c4d7b08466e95e6f1df1abc9b35ca1da48fd3206a973330c6b51090d59ad48d"
+    },
+    {
+      "path": "paks/apx_camos_config.rpak",
+      "bytes": 32648,
+      "sha256": "462206a3c0dbf21ceb4a6c1eb3e60aee30a98e0d8e7dca133232ceca70fcfb7c"
+    },
+    {
+      "path": "paks/gaban_apex_bank_00.rpak",
+      "bytes": 87753,
+      "sha256": "6d618ac56e4dcd81832e17de55a5bdd6487e34a280bb053c1ee5f736f9e2ea23"
+    },
+    {
+      "path": "paks/gaban_apex_bank_01.rpak",
+      "bytes": 87753,
+      "sha256": "0a8d83ba6e5164ce74646a14edc1ff0f27663b1676c52be4b51edc00f8ac4513"
+    },
+    {
+      "path": "paks/gaban_apex_bank_02.rpak",
+      "bytes": 87753,
+      "sha256": "a61255889122a5d144f98420a186a1f7c3c13f656d44b8e1584fd1d45ab12d2e"
+    },
+    {
+      "path": "paks/gaban_apex_bank_03.rpak",
+      "bytes": 87753,
+      "sha256": "0c7e4afb055e8d487b238578195bb8cf01be83aaf902ab0ea70d812892e225ce"
+    },
+    {
+      "path": "paks/gaban_apex_bank_04.rpak",
+      "bytes": 87753,
+      "sha256": "69ae6bb803efa2850b76943742b01b3666e933fe447f9b1f940ff2a321d6b74b"
+    },
+    {
+      "path": "paks/gaban_apex_bank_05.rpak",
+      "bytes": 87753,
+      "sha256": "968796c3b0495399c65fd8fd6432dc61312aee2a1759cb5eca07205e60f975f2"
+    },
+    {
+      "path": "paks/gaban_apex_bank_06.rpak",
+      "bytes": 87753,
+      "sha256": "c543b75ac9693e363a3f44b075f2196f7b145a0a08adb61ed054bd17bd352c77"
+    },
+    {
+      "path": "paks/gaban_apex_bank_07.rpak",
+      "bytes": 87753,
+      "sha256": "d6418e744fef4ad3df32bf7fbc7f26e8e33ce41fb1688c1934956454e5623e98"
+    },
+    {
+      "path": "paks/gaban_apex_bank_08.rpak",
+      "bytes": 87753,
+      "sha256": "0ff83ac5fd5aaf68c42ec5b93bc821faaf4373d097cb81758c7cf1c8a1a5af41"
+    },
+    {
+      "path": "paks/gaban_apex_bank_09.rpak",
+      "bytes": 87753,
+      "sha256": "6a2751efd8c5b8a9c0bf362eed769e99b11a8b99bcf9ce4e5fc97c9ecfcc1c0e"
+    },
+    {
+      "path": "paks/gaban_apex_bank_10.rpak",
+      "bytes": 87753,
+      "sha256": "1a632ad1c492af5799677b24f088cf52c8d0c087a8a39715a8ad7da55d94ca71"
+    },
+    {
+      "path": "paks/gaban_apex_bank_11.rpak",
+      "bytes": 87753,
+      "sha256": "6eb552096818a078700c939b133ec1cbf1c06ce7c0f45cc5f025ba86f10b3c1e"
+    },
+    {
+      "path": "paks/rpak.json",
+      "bytes": 108,
+      "sha256": "aebfe656595bbc74ae3bcceee3f2657e8d5905091248f5fa0e83ac587ef2184b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1863,
+      "sha256": "c8d4342af6fc6037ac4f3c73bd3860202ade1138cc99ce19ae33179683c88f41"
+    },
+    {
+      "path": "sources/APEX-CATALOG.json",
+      "bytes": 120737,
+      "sha256": "3c6bef5764928371a0db7ba59920b4f0947c5e93af49912f12faee15c9d8355d"
+    },
+    {
+      "path": "sources/APEX-TEXTURE-SOURCES.md",
+      "bytes": 3636,
+      "sha256": "9b73904faac213e8b7b78dffae9bebbad593305412796eb402660b439c243571"
+    }
+  ]
+}

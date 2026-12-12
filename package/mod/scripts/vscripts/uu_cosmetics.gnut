@@ -1,0 +1,1389 @@
+untyped
+
+global function UU_GetLocalSkin
+global function UU_SetLocalSkin
+global function APX_GetLocalCamo
+global function APX_SetLocalCamo
+global function APX_GetCamoId
+global function APX_GetCamoIndex
+global function APX_IsAvailable
+global function APX_IsWeaponSupported
+global function APX_IsTargetSupported
+global function APX_GetTitanCamo
+global function APX_SetTitanCamo
+global function APX_MapPreviewCamo
+global function APX_ClearPreviewCamo
+global function APX_ClearAllPreviewCamos
+#if UI
+global function UU_RecordPilotSkinSelection
+#endif
+#if CLIENT
+global function UU_Cosmetics_Init
+#endif
+
+// Preserve the existing per-loadout archive format when updating the package.
+const int UU_SAVED_LOADOUT_LIMIT = 32
+table<string, int> UU_WEAPON_FAMILY_COUNTS = {
+    ["mp_weapon_rspn101"] = 11,
+    ["mp_weapon_rspn101_og"] = 8,
+    ["mp_weapon_hemlok"] = 8,
+    ["mp_weapon_vinson"] = 9,
+    ["mp_weapon_g2"] = 8,
+    ["mp_weapon_alternator_smg"] = 8,
+    ["mp_weapon_car"] = 9,
+    ["mp_weapon_r97"] = 8,
+    ["mp_weapon_hemlok_smg"] = 8,
+    ["mp_weapon_esaw"] = 9,
+    ["mp_weapon_lstar"] = 8,
+    ["mp_weapon_lmg"] = 10,
+    ["mp_weapon_doubletake"] = 8,
+    ["mp_weapon_sniper"] = 8,
+    ["mp_weapon_dmr"] = 8,
+    ["mp_weapon_shotgun"] = 8,
+    ["mp_weapon_mastiff"] = 8,
+    ["mp_weapon_pulse_lmg"] = 8,
+    ["mp_weapon_epg"] = 8,
+    ["mp_weapon_smr"] = 8,
+    ["mp_weapon_softball"] = 8,
+    ["mp_weapon_shotgun_pistol"] = 8,
+    ["mp_weapon_semipistol"] = 8,
+    ["mp_weapon_autopistol"] = 8,
+    ["mp_weapon_smart_pistol"] = 3,
+    ["mp_weapon_wingman"] = 8,
+    ["mp_weapon_wingman_n"] = 8,
+    ["mp_weapon_rocket_launcher"] = 5,
+    ["mp_weapon_defender"] = 5,
+    ["mp_weapon_mgl"] = 5,
+    ["mp_weapon_arc_launcher"] = 5,
+}
+
+// These IDs refer to the actual source-library files, independent of menu order.
+// Engine indices are assigned by the matching packaged camo datatable.
+const int APX_FIRST_CAMO_INDEX = 200
+array<string> APX_CAMO_IDS = [
+    "apx_0193",
+    "apx_0194",
+    "apx_0195",
+    "apx_0196",
+    "apx_0197",
+    "apx_0198",
+    "apx_0199",
+    "apx_0200",
+    "apx_0201",
+    "apx_0202",
+    "apx_0203",
+    "apx_0204",
+    "apx_0205",
+    "apx_0206",
+    "apx_0207",
+    "apx_0208",
+    "apx_0209",
+    "apx_0210",
+    "apx_0211",
+    "apx_0212",
+    "apx_0213",
+    "apx_0214",
+    "apx_0215",
+    "apx_0216",
+    "apx_0217",
+    "apx_0218",
+    "apx_0219",
+    "apx_0220",
+    "apx_0221",
+    "apx_0222",
+    "apx_0223",
+    "apx_0224",
+    "apx_0225",
+    "apx_0226",
+    "apx_0227",
+    "apx_0228",
+    "apx_0229",
+    "apx_0230",
+    "apx_0231",
+    "apx_0232",
+    "apx_0234",
+    "apx_0235",
+    "apx_0236",
+    "apx_0237",
+    "apx_0238",
+    "apx_0239",
+    "apx_0240",
+    "apx_0241",
+    "apx_0242",
+    "apx_0243",
+    "apx_0244",
+    "apx_0245",
+    "apx_0272",
+    "apx_0274",
+    "apx_0279",
+    "apx_0293",
+    "apx_0304",
+    "apx_0441",
+    "apx_0493",
+    "apx_0506",
+    "apx_0532",
+    "apx_0539",
+    "apx_0582",
+    "apx_0586",
+    "apx_0246",
+    "apx_0247",
+    "apx_0248",
+    "apx_0249",
+    "apx_0250",
+    "apx_0251",
+    "apx_0252",
+    "apx_0253",
+    "apx_0254",
+    "apx_0255",
+    "apx_0256",
+    "apx_0257",
+    "apx_0258",
+    "apx_0259",
+    "apx_0260",
+    "apx_0261",
+    "apx_0262",
+    "apx_0263",
+    "apx_0264",
+    "apx_0265",
+    "apx_0266",
+    "apx_0267",
+    "apx_0268",
+    "apx_0269",
+    "apx_0270",
+    "apx_0271",
+    "apx_0273",
+    "apx_0275",
+    "apx_0276",
+    "apx_0277",
+    "apx_0278",
+    "apx_0280",
+    "apx_0281",
+    "apx_0282",
+    "apx_0283",
+    "apx_0284",
+    "apx_0285",
+    "apx_0286",
+    "apx_0287",
+    "apx_0288",
+    "apx_0289",
+    "apx_0290",
+    "apx_0291",
+    "apx_0292",
+    "apx_0294",
+    "apx_0295",
+    "apx_0296",
+    "apx_0297",
+    "apx_0298",
+    "apx_0299",
+    "apx_0300",
+    "apx_0301",
+    "apx_0302",
+    "apx_0303",
+    "apx_0305",
+    "apx_0306",
+    "apx_0307",
+    "apx_0308",
+    "apx_0309",
+    "apx_0310",
+    "apx_0311",
+    "apx_0312",
+    "apx_0313",
+    "apx_0314",
+    "apx_0315",
+    "apx_0316",
+    "apx_0317",
+    "apx_0318",
+    "apx_0319",
+    "apx_0320",
+    "apx_0321",
+    "apx_0322",
+    "apx_0323",
+    "apx_0324",
+    "apx_0325",
+    "apx_0327",
+    "apx_0328",
+    "apx_0329",
+    "apx_0330",
+    "apx_0331",
+    "apx_0332",
+    "apx_0333",
+    "apx_0334",
+    "apx_0335",
+    "apx_0336",
+    "apx_0337",
+    "apx_0338",
+    "apx_0339",
+    "apx_0340",
+    "apx_0341",
+    "apx_0342",
+    "apx_0343",
+    "apx_0344",
+    "apx_0345",
+    "apx_0346",
+    "apx_0347",
+    "apx_0348",
+    "apx_0349",
+    "apx_0350",
+    "apx_0351",
+    "apx_0352",
+    "apx_0353",
+    "apx_0354",
+    "apx_0355",
+    "apx_0356",
+    "apx_0357",
+    "apx_0358",
+    "apx_0359",
+    "apx_0360",
+    "apx_0361",
+    "apx_0362",
+    "apx_0363",
+    "apx_0364",
+    "apx_0365",
+    "apx_0366",
+    "apx_0367",
+    "apx_0368",
+    "apx_0369",
+    "apx_0370",
+    "apx_0372",
+    "apx_0373",
+    "apx_0374",
+    "apx_0375",
+    "apx_0376",
+    "apx_0377",
+    "apx_0378",
+    "apx_0379",
+    "apx_0380",
+    "apx_0381",
+    "apx_0382",
+    "apx_0383",
+    "apx_0384",
+    "apx_0385",
+    "apx_0386",
+    "apx_0387",
+    "apx_0388",
+    "apx_0389",
+    "apx_0390",
+    "apx_0391",
+    "apx_0392",
+    "apx_0393",
+    "apx_0394",
+    "apx_0395",
+    "apx_0396",
+    "apx_0397",
+    "apx_0398",
+    "apx_0399",
+    "apx_0400",
+    "apx_0401",
+    "apx_0402",
+    "apx_0403",
+    "apx_0404",
+    "apx_0405",
+    "apx_0406",
+    "apx_0407",
+    "apx_0408",
+    "apx_0409",
+    "apx_0410",
+    "apx_0411",
+    "apx_0412",
+    "apx_0413",
+    "apx_0414",
+    "apx_0415",
+    "apx_0416",
+    "apx_0417",
+    "apx_0418",
+    "apx_0419",
+    "apx_0420",
+    "apx_0421",
+    "apx_0422",
+    "apx_0423",
+    "apx_0424",
+    "apx_0425",
+    "apx_0426",
+    "apx_0427",
+    "apx_0428",
+    "apx_0429",
+    "apx_0430",
+    "apx_0431",
+    "apx_0432",
+    "apx_0433",
+    "apx_0434",
+    "apx_0435",
+    "apx_0436",
+    "apx_0437",
+    "apx_0438",
+    "apx_0439",
+    "apx_0440",
+    "apx_0442",
+    "apx_0443",
+    "apx_0444",
+    "apx_0445",
+    "apx_0446",
+    "apx_0447",
+    "apx_0448",
+    "apx_0449",
+    "apx_0450",
+    "apx_0451",
+    "apx_0452",
+    "apx_0453",
+    "apx_0454",
+    "apx_0455",
+    "apx_0456",
+    "apx_0457",
+    "apx_0458",
+    "apx_0459",
+    "apx_0460",
+    "apx_0461",
+    "apx_0462",
+    "apx_0463",
+    "apx_0464",
+    "apx_0465",
+    "apx_0466",
+    "apx_0467",
+    "apx_0468",
+    "apx_0469",
+    "apx_0470",
+    "apx_0471",
+    "apx_0472",
+    "apx_0473",
+    "apx_0474",
+    "apx_0475",
+    "apx_0476",
+    "apx_0477",
+    "apx_0478",
+    "apx_0479",
+    "apx_0480",
+    "apx_0481",
+    "apx_0482",
+    "apx_0483",
+    "apx_0484",
+    "apx_0485",
+    "apx_0486",
+    "apx_0487",
+    "apx_0488",
+    "apx_0489",
+    "apx_0490",
+    "apx_0491",
+    "apx_0492",
+    "apx_0494",
+    "apx_0495",
+    "apx_0496",
+    "apx_0497",
+    "apx_0498",
+    "apx_0499",
+    "apx_0500",
+    "apx_0501",
+    "apx_0502",
+    "apx_0503",
+    "apx_0504",
+    "apx_0505",
+    "apx_0507",
+    "apx_0508",
+    "apx_0509",
+    "apx_0510",
+    "apx_0511",
+    "apx_0512",
+    "apx_0513",
+    "apx_0514",
+    "apx_0515",
+    "apx_0516",
+    "apx_0517",
+    "apx_0518",
+    "apx_0519",
+    "apx_0520",
+    "apx_0521",
+    "apx_0522",
+    "apx_0523",
+    "apx_0524",
+    "apx_0525",
+    "apx_0526",
+    "apx_0527",
+    "apx_0528",
+    "apx_0529",
+    "apx_0530",
+    "apx_0531",
+    "apx_0533",
+    "apx_0534",
+    "apx_0535",
+    "apx_0536",
+    "apx_0537",
+    "apx_0538",
+    "apx_0540",
+    "apx_0541",
+    "apx_0542",
+    "apx_0543",
+    "apx_0544",
+    "apx_0545",
+    "apx_0546",
+    "apx_0547",
+    "apx_0548",
+    "apx_0549",
+    "apx_0550",
+    "apx_0551",
+    "apx_0552",
+    "apx_0553",
+    "apx_0554",
+    "apx_0555",
+    "apx_0556",
+    "apx_0557",
+    "apx_0558",
+    "apx_0559",
+    "apx_0560",
+    "apx_0561",
+    "apx_0562",
+    "apx_0563",
+    "apx_0564",
+    "apx_0565",
+    "apx_0566",
+    "apx_0567",
+    "apx_0568",
+    "apx_0569",
+    "apx_0570",
+    "apx_0571",
+    "apx_0572",
+    "apx_0573",
+    "apx_0574",
+    "apx_0575",
+    "apx_0576",
+    "apx_0577",
+    "apx_0578",
+    "apx_0579",
+    "apx_0580",
+    "apx_0581",
+    "apx_0583",
+    "apx_0584",
+    "apx_0585",
+    "apx_0587",
+    "apx_0588",
+    "apx_0589",
+    "apx_0590",
+    "apx_0591",
+    "apx_0592",
+    "apx_0593",
+    "apx_0594",
+    "apx_0595",
+    "apx_0596",
+    "apx_0597",
+    "apx_0598",
+    "apx_0599",
+    "apx_0600",
+    "apx_0601",
+    "apx_0602",
+    "apx_0603",
+    "apx_0604",
+    "apx_0605",
+    "apx_0606",
+    "apx_0607",
+    "apx_0608",
+    "apx_0609",
+    "apx_0610",
+    "apx_0611",
+    "apx_0612",
+    "apx_0613",
+    "apx_0614",
+    "apx_0615",
+    "apx_0616",
+    "apx_0617",
+    "apx_0618",
+    "apx_0619",
+    "apx_0620",
+    "apx_0621",
+    "apx_0622",
+    "apx_0623",
+    "apx_0624",
+    "apx_0625",
+    "apx_0626",
+    "apx_0627",
+    "apx_0628",
+    "apx_0629",
+    "apx_0630",
+    "apx_0632",
+    "apx_0633",
+    "apx_0634",
+    "apx_0635",
+    "apx_0636",
+    "apx_0637",
+    "apx_0638",
+    "apx_0639",
+    "apx_0640",
+    "apx_0641",
+    "apx_0642",
+    "apx_0643",
+    "apx_0644",
+    "apx_0645",
+    "apx_0646",
+    "apx_0647",
+    "apx_0648",
+]
+
+table<string, int> APX_CAMO_LOGICAL_INDICES = {}
+
+table<string, int> APX_PREVIEW_BANKS = {
+    ["primary"] = 264,
+    ["secondary"] = 265,
+    ["weapon3"] = 266,
+    ["pilot"] = 267,
+    ["titan"] = 268,
+    ["titan_weapon"] = 269,
+}
+
+// Return only a real engine index. Native owns the matching private binding.
+// Logical catalog values264..651 must never reach engine SetCamo directly.
+int function APX_MapPreviewCamo( int logical, string role )
+{
+    if ( !( role in APX_PREVIEW_BANKS ) )
+        return -1
+    string cvar = "uu_apex_preview_" + role
+    bool catalogChoice = APX_GetCamoId( logical ) != "" && APX_IsAvailable()
+    string requested = catalogChoice ? string( logical ) : "-1"
+    if ( GetConVarString( cvar ) != requested )
+        SetConVarString( cvar, requested )
+    if ( !catalogChoice )
+        return logical < APX_FIRST_CAMO_INDEX ? logical : -1
+    return logical < 264 ? logical : APX_PREVIEW_BANKS[role]
+}
+
+void function APX_ClearPreviewCamo( string role )
+{
+    APX_MapPreviewCamo( -1, role )
+}
+
+void function APX_ClearAllPreviewCamos()
+{
+    foreach ( string role, int physical in APX_PREVIEW_BANKS )
+        APX_ClearPreviewCamo( role )
+}
+
+bool function APX_IsAvailable()
+{
+    // Native verification owns this flag. Archived choices survive a missing pack.
+    return GetConVarInt( "uu_apex_assets_ready" ) == 1
+}
+
+bool function APX_IsWeaponSupported( string weaponRef )
+{
+    return weaponRef in UU_WEAPON_FAMILY_COUNTS
+}
+
+bool function APX_IsTargetSupported( string target )
+{
+    return APX_IsWeaponSupported( target ) || target == "pilot_body" || target == "titan_body"
+        || target == "titan_prime_body" || target == "titan_weapon"
+}
+
+int function APX_GetTitanCamo( string target, int loadoutIndex )
+{
+    if ( loadoutIndex < 0 || loadoutIndex >= UU_SAVED_LOADOUT_LIMIT || !APX_IsTargetSupported( target ) )
+        return -1
+    foreach ( string entry in split( GetConVarString( "apx_titan_camos_" + loadoutIndex ), ";" ) )
+    {
+        array<string> pair = split( entry, "=" )
+        if ( pair.len() == 2 && pair[0] == target )
+            return APX_ParseSavedCamo( target, pair[1] )
+    }
+    return -1
+}
+
+void function APX_SetTitanCamo( string target, int loadoutIndex, int camoIndex )
+{
+    if ( loadoutIndex < 0 || loadoutIndex >= UU_SAVED_LOADOUT_LIMIT || !APX_IsTargetSupported( target ) )
+        return
+    string cvar = "apx_titan_camos_" + loadoutIndex
+    string updated = ""
+    foreach ( string entry in split( GetConVarString( cvar ), ";" ) )
+    {
+        array<string> pair = split( entry, "=" )
+        if ( pair.len() != 2 || pair[0] == target )
+            continue
+        int saved = APX_ParseSavedCamo( pair[0], pair[1] )
+        if ( saved >= APX_FIRST_CAMO_INDEX )
+            updated += pair[0] + "=" + APX_GetCamoId( saved ) + ";"
+    }
+    string camoId = APX_GetCamoId( camoIndex )
+    if ( camoId != "" )
+        updated += target + "=" + camoId + ";"
+    SetConVarString( cvar, updated )
+    printt( "[APX_SELECT] Saved titan", "slot=" + loadoutIndex, "target=" + target, "id=" + camoId )
+}
+
+int function APX_GetCamoIndex( int catalogIndex )
+{
+    if ( catalogIndex < 0 || catalogIndex >= APX_CAMO_IDS.len() )
+        return -1
+    return APX_FIRST_CAMO_INDEX + catalogIndex
+}
+
+string function APX_GetCamoId( int camoIndex )
+{
+    int catalogIndex = camoIndex - APX_FIRST_CAMO_INDEX
+    if ( catalogIndex < 0 || catalogIndex >= APX_CAMO_IDS.len() )
+        return ""
+    return APX_CAMO_IDS[catalogIndex]
+}
+
+int function APX_ParseSavedCamo( string weaponRef, string camoId )
+{
+    if ( !APX_IsTargetSupported( weaponRef ) )
+        return -1
+    // Build once per VM; do not emit a table literal with 452 properties.
+    if ( APX_CAMO_LOGICAL_INDICES.len() == 0 )
+    {
+        for ( int i = 0; i < APX_CAMO_IDS.len(); i++ )
+            APX_CAMO_LOGICAL_INDICES[APX_CAMO_IDS[i]] <- APX_FIRST_CAMO_INDEX + i
+    }
+    if ( !( camoId in APX_CAMO_LOGICAL_INDICES ) )
+        return -1
+    return APX_CAMO_LOGICAL_INDICES[camoId]
+}
+
+int function APX_GetLocalCamo( string weaponRef, int loadoutIndex )
+{
+    if ( loadoutIndex < 0 || loadoutIndex >= UU_SAVED_LOADOUT_LIMIT || !APX_IsTargetSupported( weaponRef ) )
+        return -1
+    foreach ( string entry in split( GetConVarString( "apx_pilot_camos_" + loadoutIndex ), ";" ) )
+    {
+        array<string> pair = split( entry, "=" )
+        if ( pair.len() == 2 && pair[0] == weaponRef )
+            return APX_ParseSavedCamo( weaponRef, pair[1] )
+    }
+    return -1
+}
+
+void function APX_SetLocalCamo( string weaponRef, int loadoutIndex, int camoIndex )
+{
+    if ( loadoutIndex < 0 || loadoutIndex >= UU_SAVED_LOADOUT_LIMIT || !APX_IsTargetSupported( weaponRef ) )
+        return
+    string cvar = "apx_pilot_camos_" + loadoutIndex
+    string updated = ""
+    foreach ( string entry in split( GetConVarString( cvar ), ";" ) )
+    {
+        array<string> pair = split( entry, "=" )
+        if ( pair.len() != 2 || pair[0] == weaponRef )
+            continue
+        int saved = APX_ParseSavedCamo( pair[0], pair[1] )
+        if ( saved >= APX_FIRST_CAMO_INDEX )
+            updated += pair[0] + "=" + APX_GetCamoId( saved ) + ";"
+    }
+    string camoId = APX_GetCamoId( camoIndex )
+    if ( camoId != "" )
+    {
+        updated += weaponRef + "=" + camoId + ";"
+        if ( APX_IsWeaponSupported( weaponRef ) )
+            UU_SetLocalSkin( weaponRef, loadoutIndex, -1 )
+    }
+    SetConVarString( cvar, updated )
+    printt( "[APX_SELECT] Saved", "slot=" + loadoutIndex, "weapon=" + weaponRef,
+        "id=" + camoId, "camo=" + APX_GetLocalCamo( weaponRef, loadoutIndex ) )
+}
+
+int function UU_ParseSavedSkin( string weaponRef, string value )
+{
+    if ( !( weaponRef in UU_WEAPON_FAMILY_COUNTS ) || value.len() < 1 || value.len() > 2 )
+        return -1
+    for ( int i = 0; i < value.len(); i++ )
+        if ( value[i] < 48 || value[i] > 57 )
+            return -1
+    int skin = value.tointeger()
+    return skin >= 2 && skin < UU_WEAPON_FAMILY_COUNTS[weaponRef] ? skin : -1
+}
+
+int function UU_GetLocalSkin( string weaponRef, int loadoutIndex )
+{
+    if ( loadoutIndex < 0 || loadoutIndex >= UU_SAVED_LOADOUT_LIMIT || !( weaponRef in UU_WEAPON_FAMILY_COUNTS ) )
+        return -1
+    foreach ( string entry in split( GetConVarString( "uu_pilot_skins_" + loadoutIndex ), ";" ) )
+    {
+        array<string> pair = split( entry, "=" )
+        if ( pair.len() == 2 && pair[0] == weaponRef )
+            return UU_ParseSavedSkin( weaponRef, pair[1] )
+    }
+    return -1
+}
+
+void function UU_SetLocalSkin( string weaponRef, int loadoutIndex, int skinIndex )
+{
+    if ( loadoutIndex < 0 || loadoutIndex >= UU_SAVED_LOADOUT_LIMIT || !( weaponRef in UU_WEAPON_FAMILY_COUNTS ) )
+    {
+        printt( "[UU_SELECT] Rejected", "slot=" + loadoutIndex, "weapon=" + weaponRef, "skin=" + skinIndex )
+        return
+    }
+    string cvar = "uu_pilot_skins_" + loadoutIndex
+    string updated = ""
+    foreach ( string entry in split( GetConVarString( cvar ), ";" ) )
+    {
+        array<string> pair = split( entry, "=" )
+        if ( pair.len() != 2 || pair[0] == weaponRef )
+            continue
+        int saved = UU_ParseSavedSkin( pair[0], pair[1] )
+        if ( saved >= 2 )
+            updated += pair[0] + "=" + saved + ";"
+    }
+    if ( skinIndex >= 2 && skinIndex < UU_WEAPON_FAMILY_COUNTS[weaponRef] )
+    {
+        updated += weaponRef + "=" + skinIndex + ";"
+        APX_SetLocalCamo( weaponRef, loadoutIndex, -1 )
+    }
+    SetConVarString( cvar, updated )
+    printt( "[UU_SELECT] Saved", "slot=" + loadoutIndex, "weapon=" + weaponRef, "requested=" + skinIndex,
+        "stored=" + UU_GetLocalSkin( weaponRef, loadoutIndex ) )
+}
+
+#if UI
+// The camo menu calls this at the actual selection point, before submitting pdata.
+// Preview focus must never call this helper.
+void function UU_RecordPilotSkinSelection( int loadoutIndex, string camoProperty, int skinIndex )
+{
+    if ( loadoutIndex < 0 || loadoutIndex >= GetAllCachedPilotLoadouts().len() )
+        return
+    PilotLoadoutDef loadout = GetCachedPilotLoadout( loadoutIndex )
+    string weaponRef = ""
+    if ( camoProperty == "primaryCamoIndex" )
+        weaponRef = loadout.primary
+    else if ( camoProperty == "secondaryCamoIndex" )
+        weaponRef = loadout.secondary
+    else if ( camoProperty == "weapon3CamoIndex" )
+        weaponRef = loadout.weapon3
+    if ( weaponRef != "" )
+    {
+        // Selecting any stock camo or Elite tile cancels the local Apex override.
+        APX_SetLocalCamo( weaponRef, loadoutIndex, -1 )
+        UU_SetLocalSkin( weaponRef, loadoutIndex, skinIndex )
+    }
+}
+#endif
+
+#if CLIENT
+struct UUResolvedLoadout
+{
+    int index = -1
+    string reason = "not_resolved"
+    PilotLoadoutDef& active
+    string failureDetails = ""
+}
+
+struct
+{
+    bool workerStarted = false
+    entity avatarPlayer = null
+    entity avatarWeapon = null
+    bool avatarIsTitan = false
+    float nextAvatarResolve = 0.0
+    int avatarSlot = -1
+    bool avatarPrime = false
+    string avatarTitanWeapon = ""
+    string avatarDiagnostic = ""
+    entity ownedTitan = null
+    int ownedTitanSlot = -1
+    bool ownedTitanPrime = false
+    float nextOwnedTitanResolve = 0.0
+    string ownedTitanError = ""
+    entity lastPlayer = null
+    entity lastWeapon = null
+    float nextResolve = 0.0
+    UUResolvedLoadout& resolved
+    string lastDiagnostic = ""
+    string lastError = ""
+    float nextErrorLog = 0.0
+    string lastResolutionFailure = ""
+} file
+
+string function UU_NormalizeOptionalValue( string value )
+{
+    string sentinel = value.tolower()
+    return sentinel == "" || sentinel == "null" || sentinel == "none" ? "" : value
+}
+
+array<string> function UU_NormalizeModSet( array<string> values )
+{
+    array<string> result
+    foreach ( string value in values )
+    {
+        string normalized = UU_NormalizeOptionalValue( value )
+        if ( normalized != "" && !result.contains( normalized ) )
+            result.append( normalized )
+    }
+    return result
+}
+
+bool function UU_SameModSet( array<string> a, array<string> b )
+{
+    array<string> left = UU_NormalizeModSet( a )
+    array<string> right = UU_NormalizeModSet( b )
+    if ( left.len() != right.len() )
+        return false
+    foreach ( string value in left )
+        if ( !right.contains( value ) )
+            return false
+    return true
+}
+
+bool function UU_SameWeaponConfiguration( PilotLoadoutDef a, PilotLoadoutDef b )
+{
+    return UU_NormalizeOptionalValue( a.primary ) == UU_NormalizeOptionalValue( b.primary )
+        && UU_NormalizeOptionalValue( a.primaryAttachment ) == UU_NormalizeOptionalValue( b.primaryAttachment )
+        && UU_SameModSet( [a.primaryMod1, a.primaryMod2, a.primaryMod3], [b.primaryMod1, b.primaryMod2, b.primaryMod3] )
+        && UU_NormalizeOptionalValue( a.secondary ) == UU_NormalizeOptionalValue( b.secondary )
+        && UU_SameModSet( [a.secondaryMod1, a.secondaryMod2, a.secondaryMod3], [b.secondaryMod1, b.secondaryMod2, b.secondaryMod3] )
+        && UU_NormalizeOptionalValue( a.weapon3 ) == UU_NormalizeOptionalValue( b.weapon3 )
+        && UU_SameModSet( [a.weapon3Mod1, a.weapon3Mod2, a.weapon3Mod3], [b.weapon3Mod1, b.weapon3Mod2, b.weapon3Mod3] )
+}
+
+bool function UU_SameLoadout( PilotLoadoutDef a, PilotLoadoutDef b )
+{
+    // Cosmetic values may be rejected by the server. They are never identity
+    // fields. Keep names and pilot equipment only for the stronger comparison.
+    return UU_SameWeaponConfiguration( a, b )
+        && a.name == b.name
+        && UU_NormalizeOptionalValue( a.suit ) == UU_NormalizeOptionalValue( b.suit )
+        && UU_NormalizeOptionalValue( a.race ) == UU_NormalizeOptionalValue( b.race )
+        && UU_NormalizeOptionalValue( a.execution ) == UU_NormalizeOptionalValue( b.execution )
+        && UU_NormalizeOptionalValue( a.ordnance ) == UU_NormalizeOptionalValue( b.ordnance )
+        && UU_NormalizeOptionalValue( a.passive1 ) == UU_NormalizeOptionalValue( b.passive1 )
+        && UU_NormalizeOptionalValue( a.passive2 ) == UU_NormalizeOptionalValue( b.passive2 )
+}
+
+string function UU_ModDescription( array<string> values )
+{
+    string result = ""
+    foreach ( string value in values )
+        result += "[" + value + "]"
+    return result
+}
+
+string function UU_WeaponConfigurationDescription( PilotLoadoutDef loadout, bool normalize )
+{
+    string primary = loadout.primary
+    string attachment = loadout.primaryAttachment
+    string secondary = loadout.secondary
+    string weapon3 = loadout.weapon3
+    array<string> primaryMods = [loadout.primaryMod1, loadout.primaryMod2, loadout.primaryMod3]
+    array<string> secondaryMods = [loadout.secondaryMod1, loadout.secondaryMod2, loadout.secondaryMod3]
+    array<string> thirdMods = [loadout.weapon3Mod1, loadout.weapon3Mod2, loadout.weapon3Mod3]
+    if ( normalize )
+    {
+        primary = UU_NormalizeOptionalValue( primary )
+        attachment = UU_NormalizeOptionalValue( attachment )
+        secondary = UU_NormalizeOptionalValue( secondary )
+        weapon3 = UU_NormalizeOptionalValue( weapon3 )
+        primaryMods = UU_NormalizeModSet( primaryMods )
+        secondaryMods = UU_NormalizeModSet( secondaryMods )
+        thirdMods = UU_NormalizeModSet( thirdMods )
+    }
+    return "primary=[" + primary + "] attachment=[" + attachment + "] mods=" + UU_ModDescription( primaryMods )
+        + " secondary=[" + secondary + "] mods=" + UU_ModDescription( secondaryMods )
+        + " weapon3=[" + weapon3 + "] mods=" + UU_ModDescription( thirdMods )
+}
+
+bool function UU_LoadoutContainsWeapon( PilotLoadoutDef loadout, string weaponRef )
+{
+    return weaponRef != "" && ( loadout.primary == weaponRef || loadout.secondary == weaponRef || loadout.weapon3 == weaponRef )
+}
+
+string function UU_DescribeResolutionFailure( entity player, PilotLoadoutDef active, string weaponRef, int spawnIndex, int count )
+{
+    string details = "[UU_RESOLVE] held=" + weaponRef + " spawn=" + spawnIndex
+        + " initialized=" + player.GetPersistentVarAsInt( "initializedVersion" ) + "/" + PERSISTENCE_INIT_VERSION
+        + " candidates=" + count + "\n[UU_RESOLVE] active raw " + UU_WeaponConfigurationDescription( active, false )
+        + "\n[UU_RESOLVE] active normalized " + UU_WeaponConfigurationDescription( active, true )
+    int shown = 0
+    for ( int i = 0; i < count; i++ )
+    {
+        PilotLoadoutDef candidate = GetPilotLoadoutFromPersistentData( player, i )
+        // Include the spawn candidate and a bounded sample of slots that could
+        // contain this gun or already have its local skin selection saved.
+        if ( i != spawnIndex && !( shown < 4 && ( UU_LoadoutContainsWeapon( candidate, weaponRef ) || UU_GetLocalSkin( weaponRef, i ) >= 2 ) ) )
+            continue
+        details += "\n[UU_RESOLVE] slot=" + i + " saved=" + UU_GetLocalSkin( weaponRef, i )
+            + " pdata raw " + UU_WeaponConfigurationDescription( candidate, false )
+            + "\n[UU_RESOLVE] slot=" + i + " pdata normalized " + UU_WeaponConfigurationDescription( candidate, true )
+        if ( i < GetAllCachedPilotLoadouts().len() )
+            details += "\n[UU_RESOLVE] slot=" + i + " cached raw " + UU_WeaponConfigurationDescription( GetCachedPilotLoadout( i ), false )
+        shown++
+    }
+    return details
+}
+
+UUResolvedLoadout function UU_ResolveMatchLoadout( entity player, string weaponRef )
+{
+    UUResolvedLoadout result
+    result.active = GetActivePilotLoadout( player )
+    // CLIENT's shared cache is populated asynchronously. Read current persistent
+    // slots directly instead of depending on that cache's initialization gate.
+    int count = PersistenceGetArrayCount( "pilotLoadouts" )
+    if ( count > UU_SAVED_LOADOUT_LIMIT )
+        count = UU_SAVED_LOADOUT_LIMIT
+    int spawnIndex = -1
+    try
+    {
+        spawnIndex = GetPersistentSpawnLoadoutIndex( player, "pilot" )
+    }
+    catch ( error )
+    {
+        // A missing spawn-index value must not prevent a unique equipment match.
+    }
+    int fullMatches = 0
+    int fullIndex = -1
+    int weaponMatches = 0
+    int weaponIndex = -1
+    bool spawnFullMatch = false
+    bool spawnWeaponMatch = false
+    for ( int i = 0; i < count; i++ )
+    {
+        PilotLoadoutDef candidate = GetPilotLoadoutFromPersistentData( player, i )
+        if ( !UU_SameWeaponConfiguration( result.active, candidate ) )
+            continue
+        weaponMatches++
+        weaponIndex = i
+        if ( i == spawnIndex )
+            spawnWeaponMatch = true
+        if ( UU_SameLoadout( result.active, candidate ) )
+        {
+            fullMatches++
+            fullIndex = i
+            if ( i == spawnIndex )
+                spawnFullMatch = true
+        }
+    }
+
+    // Search all strong matches first: a queued next-spawn slot may have the
+    // same guns but different pilot equipment from the currently active slot.
+    if ( fullMatches == 1 )
+    {
+        result.index = fullIndex
+        result.reason = "unique_full"
+    }
+    else if ( fullMatches > 1 )
+    {
+        if ( spawnFullMatch )
+        {
+            result.index = spawnIndex
+            result.reason = "persistent_spawn_full"
+        }
+        else
+            result.reason = "ambiguous_full"
+    }
+    else if ( spawnWeaponMatch )
+    {
+        // Editing a name, execution or kit while alive changes the cache before
+        // activePilotLoadout. A verified spawn slot can still identify its guns.
+        result.index = spawnIndex
+        result.reason = "persistent_spawn_weapons"
+    }
+    else if ( weaponMatches == 1 )
+    {
+        result.index = weaponIndex
+        result.reason = "unique_weapons"
+    }
+    else
+        result.reason = weaponMatches == 0 ? "no_equipment_match" : "ambiguous_weapons"
+
+    // An archived UI hint or Northstar custom net-int is not authoritative on
+    // Respawn servers. Do not guess when several saved slots match.
+    if ( result.index < 0 )
+        result.failureDetails = UU_DescribeResolutionFailure( player, result.active, weaponRef, spawnIndex, count )
+    return result
+}
+
+bool function UU_WeaponMatchesLoadout( entity weapon, PilotLoadoutDef active )
+{
+    string ref = weapon.GetWeaponClassName()
+    array<string> expected
+    int slots = 0
+    if ( ref == active.primary )
+    {
+        expected = [ active.primaryAttachment, active.primaryMod1, active.primaryMod2, active.primaryMod3 ]
+        slots++
+    }
+    if ( ref == active.secondary )
+    {
+        expected = [ active.secondaryMod1, active.secondaryMod2, active.secondaryMod3 ]
+        slots++
+    }
+    if ( ref == active.weapon3 )
+    {
+        expected = [ active.weapon3Mod1, active.weapon3Mod2, active.weapon3Mod3 ]
+        slots++
+    }
+    if ( slots != 1 )
+        return false
+    array<string> actual = weapon.GetMods()
+    foreach ( string mod in UU_NormalizeModSet( expected ) )
+        if ( !actual.contains( mod ) )
+            return false
+    return true
+}
+
+string function UU_ModelPath( asset model )
+{
+    string value = string( model )
+    if ( value.len() >= 3 && value.slice( 0, 2 ) == "$\"" && value.slice( value.len() - 1 ) == "\"" )
+        value = value.slice( 2, value.len() - 1 )
+    for ( int i = 0; i < value.len(); i++ )
+        if ( value[i] == 59 || value[i] < 32 )
+            return ""
+    return value.tolower()
+}
+
+void function UU_ClearRenderRequest()
+{
+    if ( GetConVarString( "uu_native_render_request" ) != "" )
+        SetConVarString( "uu_native_render_request", "" )
+    APX_PublishRequest( "uu_native_render_body_request", "" )
+    APX_PublishRequest( "uu_native_render_proxy_request", "" )
+    APX_PublishRequest( "uu_native_render_titan_request", "" )
+    APX_ClearAllPreviewCamos()
+}
+
+void function APX_PublishRequest( string cvar, string request )
+{
+    if ( GetConVarString( cvar ) != request )
+        SetConVarString( cvar, request )
+}
+
+bool function APX_LocalAvatarEligible( entity player )
+{
+    return GetMapName() != "mp_lobby" && IsValid( player ) && IsAlive( player )
+        && GetLocalViewPlayer() == player && APX_IsAvailable() && GetConVarInt( "uu_native_render_ready" ) == 1
+}
+
+int function APX_ResolveTitanSlot( entity titan, entity owner )
+{
+    entity soul = titan.GetTitanSoul()
+    if ( !IsValid( soul ) )
+        return -1
+    // GetTitanClass in cl_gamestate is private. Read the same replicated soul
+    // setting through the public engine APIs instead of depending on that helper.
+    string settings = PlayerSettingsIndexToName( soul.GetPlayerSettingsNum() )
+    string titanClass = expect string( Dev_GetPlayerSettingByKeyField_Global( settings, "titanCharacterName" ) )
+    string actualModel = UU_ModelPath( titan.GetModelName() )
+    int matches = 0
+    int matchedIndex = -1
+    int count = PersistenceGetArrayCount( "titanLoadouts" )
+    if ( count > UU_SAVED_LOADOUT_LIMIT )
+        count = UU_SAVED_LOADOUT_LIMIT
+    for ( int i = 0; i < count; i++ )
+    {
+        TitanLoadoutDef loadout = GetTitanLoadoutFromPersistentData( owner, i )
+        if ( loadout.titanClass != titanClass )
+            continue
+        string setFile = GetSetFileForTitanClassAndPrimeStatus( loadout.titanClass, IsTitanLoadoutPrime( loadout ) )
+        if ( UU_ModelPath( GetPlayerSettingsAssetForClassName( setFile, "bodymodel" ) ) != actualModel )
+            continue
+        matches++
+        matchedIndex = i
+    }
+    // A queued loadout or unregistered custom net-int must not choose a different Titan.
+    return matches == 1 ? matchedIndex : -1
+}
+
+void function APX_UpdateAvatarRequests( entity player )
+{
+    string bodyRequest = ""
+    string proxyRequest = ""
+    string realm = ""
+    int camo = -1
+    if ( APX_LocalAvatarEligible( player ) )
+    {
+        bool isTitan = player.IsTitan()
+        entity weapon = player.GetActiveWeapon()
+        if ( file.avatarPlayer != player || file.avatarWeapon != weapon || file.avatarIsTitan != isTitan || Time() >= file.nextAvatarResolve )
+        {
+            file.avatarPlayer = player
+            file.avatarWeapon = weapon
+            file.avatarIsTitan = isTitan
+            file.avatarSlot = -1
+            file.avatarPrime = false
+            file.avatarTitanWeapon = ""
+            if ( isTitan )
+            {
+                file.avatarSlot = APX_ResolveTitanSlot( player, player )
+                if ( file.avatarSlot >= 0 )
+                {
+                    // These equipment values share the existing250ms proof cache.
+                    TitanLoadoutDef loadout = GetTitanLoadoutFromPersistentData( player, file.avatarSlot )
+                    file.avatarPrime = IsTitanLoadoutPrime( loadout )
+                    file.avatarTitanWeapon = loadout.primary
+                }
+            }
+            else
+            {
+                // The same full equipment proof also works when unarmed or in melee.
+                UUResolvedLoadout resolved = UU_ResolveMatchLoadout( player, "" )
+                file.avatarSlot = resolved.index
+            }
+            file.nextAvatarResolve = Time() + 0.25
+        }
+        if ( file.avatarSlot >= 0 )
+        {
+            realm = isTitan ? "titan" : "pilot"
+            if ( isTitan )
+            {
+                camo = APX_GetTitanCamo( file.avatarPrime ? "titan_prime_body" : "titan_body", file.avatarSlot )
+            }
+            else
+                camo = APX_GetLocalCamo( "pilot_body", file.avatarSlot )
+            if ( camo >= APX_FIRST_CAMO_INDEX )
+            {
+                string modelPath = UU_ModelPath( player.GetModelName() )
+                if ( modelPath != "" )
+                    bodyRequest = "body;" + realm + ";" + modelPath + ";" + camo + ";" + player.GetSkin() + ";" + player.GetCamo()
+                entity proxy = player.GetFirstPersonProxy()
+                if ( IsValid( proxy ) )
+                {
+                    string proxyPath = UU_ModelPath( proxy.GetModelName() )
+                    if ( proxyPath != "" )
+                        proxyRequest = "body;" + realm + ";" + proxyPath + ";" + camo + ";" + proxy.GetSkin() + ";" + proxy.GetCamo()
+                }
+            }
+        }
+    }
+    else
+    {
+        file.avatarPlayer = null
+        file.avatarWeapon = null
+        file.avatarSlot = -1
+        file.nextAvatarResolve = 0.0
+    }
+    APX_PublishRequest( "uu_native_render_body_request", bodyRequest )
+    APX_PublishRequest( "uu_native_render_proxy_request", proxyRequest )
+    string diagnostic = "realm=" + realm + " slot=" + file.avatarSlot + " camo=" + camo
+        + " body=" + (bodyRequest != "") + " proxy=" + (proxyRequest != "")
+    if ( diagnostic != file.avatarDiagnostic )
+    {
+        printt( "[APX_BODY]", diagnostic )
+        file.avatarDiagnostic = diagnostic
+    }
+}
+
+string function APX_BuildTitanWeaponRequest( entity player )
+{
+    if ( !APX_LocalAvatarEligible( player ) || !player.IsTitan() || file.avatarPlayer != player || file.avatarSlot < 0 )
+        return ""
+    int camo = APX_GetTitanCamo( "titan_weapon", file.avatarSlot )
+    if ( camo < APX_FIRST_CAMO_INDEX )
+        return ""
+    entity weapon = player.GetActiveWeapon()
+    entity viewmodel = player.GetViewModelEntity()
+    if ( !IsValid( weapon ) || !IsValid( viewmodel ) || weapon.GetWeaponOwner() != player )
+        return ""
+    if ( weapon.GetWeaponClassName() != file.avatarTitanWeapon )
+        return ""
+    string vmPath = UU_ModelPath( viewmodel.GetModelName() )
+    string weaponPath = UU_ModelPath( weapon.GetModelName() )
+    if ( vmPath == "" || weaponPath == "" )
+        return ""
+    return "camo;" + vmPath + ";" + camo + ";" + viewmodel.GetSkin() + ";" + viewmodel.GetCamo()
+        + ";" + weaponPath + ";" + weapon.GetSkin() + ";" + weapon.GetCamo()
+}
+
+void function APX_UpdateOwnedTitanRequest( entity player )
+{
+    string request = ""
+    try
+    {
+        if ( APX_LocalAvatarEligible( player ) && !player.IsTitan() )
+        {
+            entity soul = player.GetTitanSoul()
+            if ( IsValid( soul ) )
+            {
+                entity titan = soul.GetTitan()
+                if ( IsValid( titan ) && titan != player && titan.IsTitan() && titan.GetBossPlayer() == player )
+                {
+                    if ( file.ownedTitan != titan || Time() >= file.nextOwnedTitanResolve )
+                    {
+                        file.ownedTitan = titan
+                        file.ownedTitanSlot = APX_ResolveTitanSlot( titan, player )
+                        file.ownedTitanPrime = false
+                        if ( file.ownedTitanSlot >= 0 )
+                        {
+                            TitanLoadoutDef loadout = GetTitanLoadoutFromPersistentData( player, file.ownedTitanSlot )
+                            file.ownedTitanPrime = IsTitanLoadoutPrime( loadout )
+                        }
+                        file.nextOwnedTitanResolve = Time() + 0.25
+                    }
+                    if ( file.ownedTitanSlot >= 0 )
+                    {
+                        int camo = APX_GetTitanCamo( file.ownedTitanPrime ? "titan_prime_body" : "titan_body", file.ownedTitanSlot )
+                        string path = UU_ModelPath( titan.GetModelName() )
+                        if ( camo >= APX_FIRST_CAMO_INDEX && path != "" )
+                            request = "body;titan;" + path + ";" + camo + ";" + titan.GetSkin() + ";" + titan.GetCamo()
+                    }
+                }
+                else
+                {
+                    file.ownedTitan = null
+                    file.ownedTitanSlot = -1
+                }
+            }
+            else
+            {
+                file.ownedTitan = null
+                file.ownedTitanSlot = -1
+            }
+        }
+        else
+        {
+            file.ownedTitan = null
+            file.ownedTitanSlot = -1
+        }
+        file.ownedTitanError = ""
+    }
+    catch ( error )
+    {
+        file.ownedTitan = null
+        file.ownedTitanSlot = -1
+        string message = string( error )
+        if ( message != file.ownedTitanError )
+        {
+            printt( "[APX_BODY] Owned Titan request paused", message )
+            file.ownedTitanError = message
+        }
+    }
+    APX_PublishRequest( "uu_native_render_titan_request", request )
+}
+
+
+void function UU_Cosmetics_Init()
+{
+    if ( file.workerStarted )
+        return
+    file.workerStarted = true
+    thread UU_ApplyLocalCosmetics()
+}
+
+void function UU_ApplyLocalCosmetics()
+{
+    OnThreadEnd(
+        function() : ()
+        {
+            file.workerStarted = false
+            try { UU_ClearRenderRequest() } catch ( error ) {}
+        }
+    )
+    printt( "[UU_MATCH] Worker started", GetMapName(), "version=1.5.0-full-apex-dev" )
+    while ( true )
+    {
+        // The positive wait also runs on every idle and error path.
+        WaitFrame()
+        WaitEndFrame()
+        try
+        {
+            string state = "inactive"
+            string request = ""
+            string weaponRef = ""
+            string vmPath = ""
+            string weaponPath = ""
+            int slot = -1
+            int skin = -1
+            int camo = -1
+            int ready = GetConVarInt( "uu_native_render_ready" )
+            string reason = "not_in_local_pilot_view"
+            entity player = GetLocalClientPlayer()
+            bool eligible = GetMapName() != "mp_lobby" && IsValid( player ) && IsAlive( player )
+                && !player.IsTitan() && GetLocalViewPlayer() == player
+            if ( eligible )
+            {
+                entity weapon = player.GetActiveWeapon()
+                if ( IsValid( weapon ) && weapon.GetWeaponOwner() == player )
+                {
+                    weaponRef = weapon.GetWeaponClassName()
+                    if ( player != file.lastPlayer || weapon != file.lastWeapon || Time() >= file.nextResolve )
+                    {
+                        file.resolved = UU_ResolveMatchLoadout( player, weaponRef )
+                        file.nextResolve = Time() + 0.25
+                        file.lastPlayer = player
+                        file.lastWeapon = weapon
+                    }
+                    slot = file.resolved.index
+                    reason = file.resolved.reason
+                    state = "unresolved_loadout"
+                    if ( slot >= 0 )
+                    {
+                        skin = UU_GetLocalSkin( weaponRef, slot )
+                        camo = APX_GetLocalCamo( weaponRef, slot )
+                        state = "no_saved_cosmetic"
+                        if ( camo >= APX_FIRST_CAMO_INDEX && !APX_IsAvailable() )
+                            state = "apex_assets_unavailable"
+                        else if ( skin >= 2 || camo >= APX_FIRST_CAMO_INDEX )
+                        {
+                            state = "weapon_not_in_loadout"
+                            if ( UU_WeaponMatchesLoadout( weapon, file.resolved.active ) )
+                            {
+                                state = "renderer_unavailable"
+                                if ( ready == 1 )
+                                {
+                                    state = "viewmodel_unavailable"
+                                    entity viewmodel = player.GetViewModelEntity()
+                                    if ( IsValid( viewmodel ) )
+                                    {
+                                        vmPath = UU_ModelPath( viewmodel.GetModelName() )
+                                        weaponPath = UU_ModelPath( weapon.GetModelName() )
+                                        state = "invalid_model_path"
+                                        if ( vmPath != "" && weaponPath != "" )
+                                        {
+                                            if ( camo >= APX_FIRST_CAMO_INDEX )
+                                            {
+                                                // Explicit eight-field mode shares the existing render adapter.
+                                                request = "camo;" + vmPath + ";" + camo + ";" + viewmodel.GetSkin() + ";" + viewmodel.GetCamo()
+                                                    + ";" + weaponPath + ";" + weapon.GetSkin() + ";" + weapon.GetCamo()
+                                            }
+                                            else
+                                            {
+                                                // Keep the seven-field hidden model-family protocol unchanged.
+                                                request = vmPath + ";" + skin + ";" + viewmodel.GetSkin() + ";" + viewmodel.GetCamo()
+                                                    + ";" + weaponPath + ";" + weapon.GetSkin() + ";" + weapon.GetCamo()
+                                            }
+                                            state = "request_active"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            else
+            {
+                file.lastPlayer = null
+                file.lastWeapon = null
+                file.nextResolve = 0.0
+            }
+            // Bodies remain independent of the active weapon and its Elite choice.
+            APX_UpdateAvatarRequests( player )
+            APX_UpdateOwnedTitanRequest( player )
+            if ( IsValid( player ) && player.IsTitan() )
+                request = APX_BuildTitanWeaponRequest( player )
+            if ( GetConVarString( "uu_native_render_request" ) != request )
+                SetConVarString( "uu_native_render_request", request )
+            string diagnostic = "state=" + state + " slot=" + slot + " via=" + reason
+                + " weapon=" + weaponRef + " skin=" + skin + " camo=" + camo + " ready=" + ready
+                + " native=" + GetConVarString( "uu_native_render_status" )
+            if ( diagnostic != file.lastDiagnostic )
+            {
+                printt( "[UU_MATCH]", diagnostic )
+                if ( state == "request_active" )
+                    printt( "[UU_REQUEST]", "slot=" + slot, "skin=" + skin, "camo=" + camo, "viewmodel=" + vmPath, "weapon=" + weaponPath )
+                file.lastDiagnostic = diagnostic
+            }
+            if ( state == "unresolved_loadout" && file.resolved.failureDetails != file.lastResolutionFailure )
+            {
+                printl( file.resolved.failureDetails )
+                file.lastResolutionFailure = file.resolved.failureDetails
+            }
+            else if ( state != "unresolved_loadout" )
+                file.lastResolutionFailure = ""
+            file.lastError = ""
+        }
+        catch ( error )
+        {
+            try { UU_ClearRenderRequest() } catch ( clearError ) {}
+            string message = string( error )
+            if ( message != file.lastError || Time() >= file.nextErrorLog )
+            {
+                printt( "[UU_MATCH] Script request paused", message )
+                file.lastError = message
+                file.nextErrorLog = Time() + 5.0
+            }
+        }
+    }
+}
+#endif

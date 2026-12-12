@@ -1,0 +1,379 @@
+{
+  "Name": "Gaban.ApexCamos",
+  "Version": "1.0.0",
+  "LoadPriority": 2,
+  "RequiredOnClient": false,
+  "Description": "Adds 452 locally selectable camo patterns for weapons, pilots and Titans. Requires UnifiedUnlocks.",
+  "ConVars": [
+    {
+      "Name": "apx_pilot_camos_0",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_1",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_2",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_3",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_4",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_5",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_6",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_7",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_8",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_9",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_10",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_11",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_12",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_13",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_14",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_15",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_16",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_17",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_18",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_19",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_20",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_21",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_22",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_23",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_24",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_25",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_26",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_27",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_28",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_29",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_30",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_pilot_camos_31",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_0",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_1",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_2",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_3",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_4",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_5",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_6",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_7",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_8",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_9",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_10",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_11",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_12",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_13",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_14",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_15",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_16",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_17",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_18",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_19",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_20",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_21",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_22",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_23",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_24",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_25",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_26",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_27",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_28",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_29",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_30",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "apx_titan_camos_31",
+      "DefaultValue": "",
+      "Flags": "ARCHIVE_PLAYERPROFILE"
+    },
+    {
+      "Name": "uu_apex_assets_ready",
+      "DefaultValue": "0",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_native_render_body_request",
+      "DefaultValue": "",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_native_render_proxy_request",
+      "DefaultValue": "",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_native_render_titan_request",
+      "DefaultValue": "",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_apex_preview_primary",
+      "DefaultValue": "-1",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_apex_preview_secondary",
+      "DefaultValue": "-1",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_apex_preview_weapon3",
+      "DefaultValue": "-1",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_apex_preview_pilot",
+      "DefaultValue": "-1",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_apex_preview_titan",
+      "DefaultValue": "-1",
+      "Flags": ""
+    },
+    {
+      "Name": "uu_apex_preview_titan_weapon",
+      "DefaultValue": "-1",
+      "Flags": ""
+    }
+  ]
+}

@@ -1,0 +1,4073 @@
+{
+  "coverage": "64 explicit community Apex tags plus388 community APEX/UNKNOWN fallback entries; not a claim to cover all current official Apex skins.",
+  "entries": [
+    {
+      "id": "apex_snow_0193",
+      "name": "Apex Pattern 0193",
+      "source_index": 193,
+      "logical_index": 200,
+      "engine_index": 200,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0193"
+    },
+    {
+      "id": "apex_snow_0194",
+      "name": "Apex Pattern 0194",
+      "source_index": 194,
+      "logical_index": 201,
+      "engine_index": 201,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0194"
+    },
+    {
+      "id": "apex_snow_0195",
+      "name": "Apex Pattern 0195",
+      "source_index": 195,
+      "logical_index": 202,
+      "engine_index": 202,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0195"
+    },
+    {
+      "id": "apex_snow_0196",
+      "name": "Apex Pattern 0196",
+      "source_index": 196,
+      "logical_index": 203,
+      "engine_index": 203,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0196"
+    },
+    {
+      "id": "apex_snow_0197",
+      "name": "Apex Pattern 0197",
+      "source_index": 197,
+      "logical_index": 204,
+      "engine_index": 204,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0197"
+    },
+    {
+      "id": "apex_snow_0198",
+      "name": "Apex Pattern 0198",
+      "source_index": 198,
+      "logical_index": 205,
+      "engine_index": 205,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0198"
+    },
+    {
+      "id": "apex_snow_0199",
+      "name": "Apex Pattern 0199",
+      "source_index": 199,
+      "logical_index": 206,
+      "engine_index": 206,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0199"
+    },
+    {
+      "id": "apex_snow_0200",
+      "name": "Apex Pattern 0200",
+      "source_index": 200,
+      "logical_index": 207,
+      "engine_index": 207,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0200"
+    },
+    {
+      "id": "apex_snow_0201",
+      "name": "Apex Pattern 0201",
+      "source_index": 201,
+      "logical_index": 208,
+      "engine_index": 208,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0201"
+    },
+    {
+      "id": "apex_snow_0202",
+      "name": "Apex Pattern 0202",
+      "source_index": 202,
+      "logical_index": 209,
+      "engine_index": 209,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0202"
+    },
+    {
+      "id": "apex_snow_0203",
+      "name": "Apex Pattern 0203",
+      "source_index": 203,
+      "logical_index": 210,
+      "engine_index": 210,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0203"
+    },
+    {
+      "id": "apex_snow_0204",
+      "name": "Apex Pattern 0204",
+      "source_index": 204,
+      "logical_index": 211,
+      "engine_index": 211,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0204"
+    },
+    {
+      "id": "apex_snow_0205",
+      "name": "Apex Pattern 0205",
+      "source_index": 205,
+      "logical_index": 212,
+      "engine_index": 212,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0205"
+    },
+    {
+      "id": "apex_snow_0206",
+      "name": "Apex Pattern 0206",
+      "source_index": 206,
+      "logical_index": 213,
+      "engine_index": 213,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0206"
+    },
+    {
+      "id": "apex_snow_0207",
+      "name": "Apex Pattern 0207",
+      "source_index": 207,
+      "logical_index": 214,
+      "engine_index": 214,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0207"
+    },
+    {
+      "id": "apex_snow_0208",
+      "name": "Apex Pattern 0208",
+      "source_index": 208,
+      "logical_index": 215,
+      "engine_index": 215,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0208"
+    },
+    {
+      "id": "apex_snow_0209",
+      "name": "Apex Pattern 0209",
+      "source_index": 209,
+      "logical_index": 216,
+      "engine_index": 216,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0209"
+    },
+    {
+      "id": "apex_snow_0210",
+      "name": "Apex Pattern 0210",
+      "source_index": 210,
+      "logical_index": 217,
+      "engine_index": 217,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0210"
+    },
+    {
+      "id": "apex_snow_0211",
+      "name": "Apex Pattern 0211",
+      "source_index": 211,
+      "logical_index": 218,
+      "engine_index": 218,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0211"
+    },
+    {
+      "id": "apex_snow_0212",
+      "name": "Apex Pattern 0212",
+      "source_index": 212,
+      "logical_index": 219,
+      "engine_index": 219,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0212"
+    },
+    {
+      "id": "apex_snow_0213",
+      "name": "Apex Pattern 0213",
+      "source_index": 213,
+      "logical_index": 220,
+      "engine_index": 220,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0213"
+    },
+    {
+      "id": "apex_snow_0214",
+      "name": "Apex Pattern 0214",
+      "source_index": 214,
+      "logical_index": 221,
+      "engine_index": 221,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0214"
+    },
+    {
+      "id": "apex_snow_0215",
+      "name": "Apex Pattern 0215",
+      "source_index": 215,
+      "logical_index": 222,
+      "engine_index": 222,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0215"
+    },
+    {
+      "id": "apex_snow_0216",
+      "name": "Apex Pattern 0216",
+      "source_index": 216,
+      "logical_index": 223,
+      "engine_index": 223,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0216"
+    },
+    {
+      "id": "apex_snow_0217",
+      "name": "Apex Pattern 0217",
+      "source_index": 217,
+      "logical_index": 224,
+      "engine_index": 224,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0217"
+    },
+    {
+      "id": "apex_snow_0218",
+      "name": "Apex Pattern 0218",
+      "source_index": 218,
+      "logical_index": 225,
+      "engine_index": 225,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0218"
+    },
+    {
+      "id": "apex_snow_0219",
+      "name": "Apex Pattern 0219",
+      "source_index": 219,
+      "logical_index": 226,
+      "engine_index": 226,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0219"
+    },
+    {
+      "id": "apex_snow_0220",
+      "name": "Apex Pattern 0220",
+      "source_index": 220,
+      "logical_index": 227,
+      "engine_index": 227,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0220"
+    },
+    {
+      "id": "apex_snow_0221",
+      "name": "Apex Pattern 0221",
+      "source_index": 221,
+      "logical_index": 228,
+      "engine_index": 228,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0221"
+    },
+    {
+      "id": "apex_snow_0222",
+      "name": "Apex Pattern 0222",
+      "source_index": 222,
+      "logical_index": 229,
+      "engine_index": 229,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0222"
+    },
+    {
+      "id": "apex_snow_0223",
+      "name": "Apex Pattern 0223",
+      "source_index": 223,
+      "logical_index": 230,
+      "engine_index": 230,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0223"
+    },
+    {
+      "id": "apex_snow_0224",
+      "name": "Apex Pattern 0224",
+      "source_index": 224,
+      "logical_index": 231,
+      "engine_index": 231,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0224"
+    },
+    {
+      "id": "apex_snow_0225",
+      "name": "Apex Pattern 0225",
+      "source_index": 225,
+      "logical_index": 232,
+      "engine_index": 232,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0225"
+    },
+    {
+      "id": "apex_snow_0226",
+      "name": "Apex Pattern 0226",
+      "source_index": 226,
+      "logical_index": 233,
+      "engine_index": 233,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0226"
+    },
+    {
+      "id": "apex_snow_0227",
+      "name": "Apex Pattern 0227",
+      "source_index": 227,
+      "logical_index": 234,
+      "engine_index": 234,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0227"
+    },
+    {
+      "id": "apex_snow_0228",
+      "name": "Apex Pattern 0228",
+      "source_index": 228,
+      "logical_index": 235,
+      "engine_index": 235,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0228"
+    },
+    {
+      "id": "apex_snow_0229",
+      "name": "Apex Pattern 0229",
+      "source_index": 229,
+      "logical_index": 236,
+      "engine_index": 236,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0229"
+    },
+    {
+      "id": "apex_snow_0230",
+      "name": "Apex Pattern 0230",
+      "source_index": 230,
+      "logical_index": 237,
+      "engine_index": 237,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0230"
+    },
+    {
+      "id": "apex_snow_0231",
+      "name": "Apex Pattern 0231",
+      "source_index": 231,
+      "logical_index": 238,
+      "engine_index": 238,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0231"
+    },
+    {
+      "id": "apex_snow_0232",
+      "name": "Apex Pattern 0232",
+      "source_index": 232,
+      "logical_index": 239,
+      "engine_index": 239,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0232"
+    },
+    {
+      "id": "apex_snow_0234",
+      "name": "Apex Pattern 0234",
+      "source_index": 234,
+      "logical_index": 240,
+      "engine_index": 240,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0234"
+    },
+    {
+      "id": "apex_snow_0235",
+      "name": "Apex Pattern 0235",
+      "source_index": 235,
+      "logical_index": 241,
+      "engine_index": 241,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0235"
+    },
+    {
+      "id": "apex_snow_0236",
+      "name": "Apex Pattern 0236",
+      "source_index": 236,
+      "logical_index": 242,
+      "engine_index": 242,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0236"
+    },
+    {
+      "id": "apex_snow_0237",
+      "name": "Apex Pattern 0237",
+      "source_index": 237,
+      "logical_index": 243,
+      "engine_index": 243,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0237"
+    },
+    {
+      "id": "apex_snow_0238",
+      "name": "Apex Pattern 0238",
+      "source_index": 238,
+      "logical_index": 244,
+      "engine_index": 244,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0238"
+    },
+    {
+      "id": "apex_snow_0239",
+      "name": "Apex Pattern 0239",
+      "source_index": 239,
+      "logical_index": 245,
+      "engine_index": 245,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0239"
+    },
+    {
+      "id": "apex_snow_0240",
+      "name": "Apex Pattern 0240",
+      "source_index": 240,
+      "logical_index": 246,
+      "engine_index": 246,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0240"
+    },
+    {
+      "id": "apex_snow_0241",
+      "name": "Apex Pattern 0241",
+      "source_index": 241,
+      "logical_index": 247,
+      "engine_index": 247,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0241"
+    },
+    {
+      "id": "apex_snow_0242",
+      "name": "Apex Pattern 0242",
+      "source_index": 242,
+      "logical_index": 248,
+      "engine_index": 248,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0242"
+    },
+    {
+      "id": "apex_snow_0243",
+      "name": "Apex Pattern 0243",
+      "source_index": 243,
+      "logical_index": 249,
+      "engine_index": 249,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0243"
+    },
+    {
+      "id": "apex_snow_0244",
+      "name": "Apex Pattern 0244",
+      "source_index": 244,
+      "logical_index": 250,
+      "engine_index": 250,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0244"
+    },
+    {
+      "id": "apex_snow_0245",
+      "name": "Apex Pattern 0245",
+      "source_index": 245,
+      "logical_index": 251,
+      "engine_index": 251,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0245"
+    },
+    {
+      "id": "apex_snow_0272",
+      "name": "Apex Pattern 0272",
+      "source_index": 272,
+      "logical_index": 252,
+      "engine_index": 252,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0272"
+    },
+    {
+      "id": "apex_snow_0274",
+      "name": "Apex Pattern 0274",
+      "source_index": 274,
+      "logical_index": 253,
+      "engine_index": 253,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0274"
+    },
+    {
+      "id": "apex_snow_0279",
+      "name": "Apex Pattern 0279",
+      "source_index": 279,
+      "logical_index": 254,
+      "engine_index": 254,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0279"
+    },
+    {
+      "id": "apex_snow_0293",
+      "name": "Apex Pattern 0293",
+      "source_index": 293,
+      "logical_index": 255,
+      "engine_index": 255,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0293"
+    },
+    {
+      "id": "apex_snow_0304",
+      "name": "Apex Pattern 0304",
+      "source_index": 304,
+      "logical_index": 256,
+      "engine_index": 256,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0304"
+    },
+    {
+      "id": "apex_snow_0441",
+      "name": "Apex Pattern 0441",
+      "source_index": 441,
+      "logical_index": 257,
+      "engine_index": 257,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0441"
+    },
+    {
+      "id": "apex_snow_0493",
+      "name": "Apex Pattern 0493",
+      "source_index": 493,
+      "logical_index": 258,
+      "engine_index": 258,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0493"
+    },
+    {
+      "id": "apex_snow_0506",
+      "name": "Apex Pattern 0506",
+      "source_index": 506,
+      "logical_index": 259,
+      "engine_index": 259,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0506"
+    },
+    {
+      "id": "apex_snow_0532",
+      "name": "Apex Pattern 0532",
+      "source_index": 532,
+      "logical_index": 260,
+      "engine_index": 260,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0532"
+    },
+    {
+      "id": "apex_snow_0539",
+      "name": "Apex Pattern 0539",
+      "source_index": 539,
+      "logical_index": 261,
+      "engine_index": 261,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0539"
+    },
+    {
+      "id": "apex_snow_0582",
+      "name": "Apex Pattern 0582",
+      "source_index": 582,
+      "logical_index": 262,
+      "engine_index": 262,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0582"
+    },
+    {
+      "id": "apex_snow_0586",
+      "name": "Apex Pattern 0586",
+      "source_index": 586,
+      "logical_index": 263,
+      "engine_index": 263,
+      "classification": "EXPLICIT_COMMUNITY_APEX",
+      "image": "rui/apx_camo/apx_0586"
+    },
+    {
+      "id": "apex_snow_0246",
+      "name": "Apex Pattern 0246",
+      "source_index": 246,
+      "logical_index": 264,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0246"
+    },
+    {
+      "id": "apex_snow_0247",
+      "name": "Apex Pattern 0247",
+      "source_index": 247,
+      "logical_index": 265,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0247"
+    },
+    {
+      "id": "apex_snow_0248",
+      "name": "Apex Pattern 0248",
+      "source_index": 248,
+      "logical_index": 266,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0248"
+    },
+    {
+      "id": "apex_snow_0249",
+      "name": "Apex Pattern 0249",
+      "source_index": 249,
+      "logical_index": 267,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0249"
+    },
+    {
+      "id": "apex_snow_0250",
+      "name": "Apex Pattern 0250",
+      "source_index": 250,
+      "logical_index": 268,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0250"
+    },
+    {
+      "id": "apex_snow_0251",
+      "name": "Apex Pattern 0251",
+      "source_index": 251,
+      "logical_index": 269,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0251"
+    },
+    {
+      "id": "apex_snow_0252",
+      "name": "Apex Pattern 0252",
+      "source_index": 252,
+      "logical_index": 270,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0252"
+    },
+    {
+      "id": "apex_snow_0253",
+      "name": "Apex Pattern 0253",
+      "source_index": 253,
+      "logical_index": 271,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0253"
+    },
+    {
+      "id": "apex_snow_0254",
+      "name": "Apex Pattern 0254",
+      "source_index": 254,
+      "logical_index": 272,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0254"
+    },
+    {
+      "id": "apex_snow_0255",
+      "name": "Apex Pattern 0255",
+      "source_index": 255,
+      "logical_index": 273,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0255"
+    },
+    {
+      "id": "apex_snow_0256",
+      "name": "Apex Pattern 0256",
+      "source_index": 256,
+      "logical_index": 274,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0256"
+    },
+    {
+      "id": "apex_snow_0257",
+      "name": "Apex Pattern 0257",
+      "source_index": 257,
+      "logical_index": 275,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0257"
+    },
+    {
+      "id": "apex_snow_0258",
+      "name": "Apex Pattern 0258",
+      "source_index": 258,
+      "logical_index": 276,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0258"
+    },
+    {
+      "id": "apex_snow_0259",
+      "name": "Apex Pattern 0259",
+      "source_index": 259,
+      "logical_index": 277,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0259"
+    },
+    {
+      "id": "apex_snow_0260",
+      "name": "Apex Pattern 0260",
+      "source_index": 260,
+      "logical_index": 278,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0260"
+    },
+    {
+      "id": "apex_snow_0261",
+      "name": "Apex Pattern 0261",
+      "source_index": 261,
+      "logical_index": 279,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0261"
+    },
+    {
+      "id": "apex_snow_0262",
+      "name": "Apex Pattern 0262",
+      "source_index": 262,
+      "logical_index": 280,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0262"
+    },
+    {
+      "id": "apex_snow_0263",
+      "name": "Apex Pattern 0263",
+      "source_index": 263,
+      "logical_index": 281,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0263"
+    },
+    {
+      "id": "apex_snow_0264",
+      "name": "Apex Pattern 0264",
+      "source_index": 264,
+      "logical_index": 282,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0264"
+    },
+    {
+      "id": "apex_snow_0265",
+      "name": "Apex Pattern 0265",
+      "source_index": 265,
+      "logical_index": 283,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0265"
+    },
+    {
+      "id": "apex_snow_0266",
+      "name": "Apex Pattern 0266",
+      "source_index": 266,
+      "logical_index": 284,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0266"
+    },
+    {
+      "id": "apex_snow_0267",
+      "name": "Apex Pattern 0267",
+      "source_index": 267,
+      "logical_index": 285,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0267"
+    },
+    {
+      "id": "apex_snow_0268",
+      "name": "Apex Pattern 0268",
+      "source_index": 268,
+      "logical_index": 286,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0268"
+    },
+    {
+      "id": "apex_snow_0269",
+      "name": "Apex Pattern 0269",
+      "source_index": 269,
+      "logical_index": 287,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0269"
+    },
+    {
+      "id": "apex_snow_0270",
+      "name": "Apex Pattern 0270",
+      "source_index": 270,
+      "logical_index": 288,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0270"
+    },
+    {
+      "id": "apex_snow_0271",
+      "name": "Apex Pattern 0271",
+      "source_index": 271,
+      "logical_index": 289,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0271"
+    },
+    {
+      "id": "apex_snow_0273",
+      "name": "Apex Pattern 0273",
+      "source_index": 273,
+      "logical_index": 290,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0273"
+    },
+    {
+      "id": "apex_snow_0275",
+      "name": "Apex Pattern 0275",
+      "source_index": 275,
+      "logical_index": 291,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0275"
+    },
+    {
+      "id": "apex_snow_0276",
+      "name": "Apex Pattern 0276",
+      "source_index": 276,
+      "logical_index": 292,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0276"
+    },
+    {
+      "id": "apex_snow_0277",
+      "name": "Apex Pattern 0277",
+      "source_index": 277,
+      "logical_index": 293,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0277"
+    },
+    {
+      "id": "apex_snow_0278",
+      "name": "Apex Pattern 0278",
+      "source_index": 278,
+      "logical_index": 294,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0278"
+    },
+    {
+      "id": "apex_snow_0280",
+      "name": "Apex Pattern 0280",
+      "source_index": 280,
+      "logical_index": 295,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0280"
+    },
+    {
+      "id": "apex_snow_0281",
+      "name": "Apex Pattern 0281",
+      "source_index": 281,
+      "logical_index": 296,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0281"
+    },
+    {
+      "id": "apex_snow_0282",
+      "name": "Apex Pattern 0282",
+      "source_index": 282,
+      "logical_index": 297,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0282"
+    },
+    {
+      "id": "apex_snow_0283",
+      "name": "Apex Pattern 0283",
+      "source_index": 283,
+      "logical_index": 298,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0283"
+    },
+    {
+      "id": "apex_snow_0284",
+      "name": "Apex Pattern 0284",
+      "source_index": 284,
+      "logical_index": 299,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0284"
+    },
+    {
+      "id": "apex_snow_0285",
+      "name": "Apex Pattern 0285",
+      "source_index": 285,
+      "logical_index": 300,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0285"
+    },
+    {
+      "id": "apex_snow_0286",
+      "name": "Apex Pattern 0286",
+      "source_index": 286,
+      "logical_index": 301,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0286"
+    },
+    {
+      "id": "apex_snow_0287",
+      "name": "Apex Pattern 0287",
+      "source_index": 287,
+      "logical_index": 302,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0287"
+    },
+    {
+      "id": "apex_snow_0288",
+      "name": "Apex Pattern 0288",
+      "source_index": 288,
+      "logical_index": 303,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0288"
+    },
+    {
+      "id": "apex_snow_0289",
+      "name": "Apex Pattern 0289",
+      "source_index": 289,
+      "logical_index": 304,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0289"
+    },
+    {
+      "id": "apex_snow_0290",
+      "name": "Apex Pattern 0290",
+      "source_index": 290,
+      "logical_index": 305,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0290"
+    },
+    {
+      "id": "apex_snow_0291",
+      "name": "Apex Pattern 0291",
+      "source_index": 291,
+      "logical_index": 306,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0291"
+    },
+    {
+      "id": "apex_snow_0292",
+      "name": "Apex Pattern 0292",
+      "source_index": 292,
+      "logical_index": 307,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0292"
+    },
+    {
+      "id": "apex_snow_0294",
+      "name": "Apex Pattern 0294",
+      "source_index": 294,
+      "logical_index": 308,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0294"
+    },
+    {
+      "id": "apex_snow_0295",
+      "name": "Apex Pattern 0295",
+      "source_index": 295,
+      "logical_index": 309,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0295"
+    },
+    {
+      "id": "apex_snow_0296",
+      "name": "Apex Pattern 0296",
+      "source_index": 296,
+      "logical_index": 310,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0296"
+    },
+    {
+      "id": "apex_snow_0297",
+      "name": "Apex Pattern 0297",
+      "source_index": 297,
+      "logical_index": 311,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0297"
+    },
+    {
+      "id": "apex_snow_0298",
+      "name": "Apex Pattern 0298",
+      "source_index": 298,
+      "logical_index": 312,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0298"
+    },
+    {
+      "id": "apex_snow_0299",
+      "name": "Apex Pattern 0299",
+      "source_index": 299,
+      "logical_index": 313,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0299"
+    },
+    {
+      "id": "apex_snow_0300",
+      "name": "Apex Pattern 0300",
+      "source_index": 300,
+      "logical_index": 314,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0300"
+    },
+    {
+      "id": "apex_snow_0301",
+      "name": "Apex Pattern 0301",
+      "source_index": 301,
+      "logical_index": 315,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0301"
+    },
+    {
+      "id": "apex_snow_0302",
+      "name": "Apex Pattern 0302",
+      "source_index": 302,
+      "logical_index": 316,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0302"
+    },
+    {
+      "id": "apex_snow_0303",
+      "name": "Apex Pattern 0303",
+      "source_index": 303,
+      "logical_index": 317,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0303"
+    },
+    {
+      "id": "apex_snow_0305",
+      "name": "Apex Pattern 0305",
+      "source_index": 305,
+      "logical_index": 318,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0305"
+    },
+    {
+      "id": "apex_snow_0306",
+      "name": "Apex Pattern 0306",
+      "source_index": 306,
+      "logical_index": 319,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0306"
+    },
+    {
+      "id": "apex_snow_0307",
+      "name": "Apex Pattern 0307",
+      "source_index": 307,
+      "logical_index": 320,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0307"
+    },
+    {
+      "id": "apex_snow_0308",
+      "name": "Apex Pattern 0308",
+      "source_index": 308,
+      "logical_index": 321,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0308"
+    },
+    {
+      "id": "apex_snow_0309",
+      "name": "Apex Pattern 0309",
+      "source_index": 309,
+      "logical_index": 322,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0309"
+    },
+    {
+      "id": "apex_snow_0310",
+      "name": "Apex Pattern 0310",
+      "source_index": 310,
+      "logical_index": 323,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0310"
+    },
+    {
+      "id": "apex_snow_0311",
+      "name": "Apex Pattern 0311",
+      "source_index": 311,
+      "logical_index": 324,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0311"
+    },
+    {
+      "id": "apex_snow_0312",
+      "name": "Apex Pattern 0312",
+      "source_index": 312,
+      "logical_index": 325,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0312"
+    },
+    {
+      "id": "apex_snow_0313",
+      "name": "Apex Pattern 0313",
+      "source_index": 313,
+      "logical_index": 326,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0313"
+    },
+    {
+      "id": "apex_snow_0314",
+      "name": "Apex Pattern 0314",
+      "source_index": 314,
+      "logical_index": 327,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0314"
+    },
+    {
+      "id": "apex_snow_0315",
+      "name": "Apex Pattern 0315",
+      "source_index": 315,
+      "logical_index": 328,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0315"
+    },
+    {
+      "id": "apex_snow_0316",
+      "name": "Apex Pattern 0316",
+      "source_index": 316,
+      "logical_index": 329,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0316"
+    },
+    {
+      "id": "apex_snow_0317",
+      "name": "Apex Pattern 0317",
+      "source_index": 317,
+      "logical_index": 330,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0317"
+    },
+    {
+      "id": "apex_snow_0318",
+      "name": "Apex Pattern 0318",
+      "source_index": 318,
+      "logical_index": 331,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0318"
+    },
+    {
+      "id": "apex_snow_0319",
+      "name": "Apex Pattern 0319",
+      "source_index": 319,
+      "logical_index": 332,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0319"
+    },
+    {
+      "id": "apex_snow_0320",
+      "name": "Apex Pattern 0320",
+      "source_index": 320,
+      "logical_index": 333,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0320"
+    },
+    {
+      "id": "apex_snow_0321",
+      "name": "Apex Pattern 0321",
+      "source_index": 321,
+      "logical_index": 334,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0321"
+    },
+    {
+      "id": "apex_snow_0322",
+      "name": "Apex Pattern 0322",
+      "source_index": 322,
+      "logical_index": 335,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0322"
+    },
+    {
+      "id": "apex_snow_0323",
+      "name": "Apex Pattern 0323",
+      "source_index": 323,
+      "logical_index": 336,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0323"
+    },
+    {
+      "id": "apex_snow_0324",
+      "name": "Apex Pattern 0324",
+      "source_index": 324,
+      "logical_index": 337,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0324"
+    },
+    {
+      "id": "apex_snow_0325",
+      "name": "Apex Pattern 0325",
+      "source_index": 325,
+      "logical_index": 338,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0325"
+    },
+    {
+      "id": "apex_snow_0327",
+      "name": "Apex Pattern 0327",
+      "source_index": 327,
+      "logical_index": 339,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0327"
+    },
+    {
+      "id": "apex_snow_0328",
+      "name": "Apex Pattern 0328",
+      "source_index": 328,
+      "logical_index": 340,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0328"
+    },
+    {
+      "id": "apex_snow_0329",
+      "name": "Apex Pattern 0329",
+      "source_index": 329,
+      "logical_index": 341,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0329"
+    },
+    {
+      "id": "apex_snow_0330",
+      "name": "Apex Pattern 0330",
+      "source_index": 330,
+      "logical_index": 342,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0330"
+    },
+    {
+      "id": "apex_snow_0331",
+      "name": "Apex Pattern 0331",
+      "source_index": 331,
+      "logical_index": 343,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0331"
+    },
+    {
+      "id": "apex_snow_0332",
+      "name": "Apex Pattern 0332",
+      "source_index": 332,
+      "logical_index": 344,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0332"
+    },
+    {
+      "id": "apex_snow_0333",
+      "name": "Apex Pattern 0333",
+      "source_index": 333,
+      "logical_index": 345,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0333"
+    },
+    {
+      "id": "apex_snow_0334",
+      "name": "Apex Pattern 0334",
+      "source_index": 334,
+      "logical_index": 346,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0334"
+    },
+    {
+      "id": "apex_snow_0335",
+      "name": "Apex Pattern 0335",
+      "source_index": 335,
+      "logical_index": 347,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0335"
+    },
+    {
+      "id": "apex_snow_0336",
+      "name": "Apex Pattern 0336",
+      "source_index": 336,
+      "logical_index": 348,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0336"
+    },
+    {
+      "id": "apex_snow_0337",
+      "name": "Apex Pattern 0337",
+      "source_index": 337,
+      "logical_index": 349,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0337"
+    },
+    {
+      "id": "apex_snow_0338",
+      "name": "Apex Pattern 0338",
+      "source_index": 338,
+      "logical_index": 350,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0338"
+    },
+    {
+      "id": "apex_snow_0339",
+      "name": "Apex Pattern 0339",
+      "source_index": 339,
+      "logical_index": 351,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0339"
+    },
+    {
+      "id": "apex_snow_0340",
+      "name": "Apex Pattern 0340",
+      "source_index": 340,
+      "logical_index": 352,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0340"
+    },
+    {
+      "id": "apex_snow_0341",
+      "name": "Apex Pattern 0341",
+      "source_index": 341,
+      "logical_index": 353,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0341"
+    },
+    {
+      "id": "apex_snow_0342",
+      "name": "Apex Pattern 0342",
+      "source_index": 342,
+      "logical_index": 354,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0342"
+    },
+    {
+      "id": "apex_snow_0343",
+      "name": "Apex Pattern 0343",
+      "source_index": 343,
+      "logical_index": 355,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0343"
+    },
+    {
+      "id": "apex_snow_0344",
+      "name": "Apex Pattern 0344",
+      "source_index": 344,
+      "logical_index": 356,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0344"
+    },
+    {
+      "id": "apex_snow_0345",
+      "name": "Apex Pattern 0345",
+      "source_index": 345,
+      "logical_index": 357,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0345"
+    },
+    {
+      "id": "apex_snow_0346",
+      "name": "Apex Pattern 0346",
+      "source_index": 346,
+      "logical_index": 358,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0346"
+    },
+    {
+      "id": "apex_snow_0347",
+      "name": "Apex Pattern 0347",
+      "source_index": 347,
+      "logical_index": 359,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0347"
+    },
+    {
+      "id": "apex_snow_0348",
+      "name": "Apex Pattern 0348",
+      "source_index": 348,
+      "logical_index": 360,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0348"
+    },
+    {
+      "id": "apex_snow_0349",
+      "name": "Apex Pattern 0349",
+      "source_index": 349,
+      "logical_index": 361,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0349"
+    },
+    {
+      "id": "apex_snow_0350",
+      "name": "Apex Pattern 0350",
+      "source_index": 350,
+      "logical_index": 362,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0350"
+    },
+    {
+      "id": "apex_snow_0351",
+      "name": "Apex Pattern 0351",
+      "source_index": 351,
+      "logical_index": 363,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0351"
+    },
+    {
+      "id": "apex_snow_0352",
+      "name": "Apex Pattern 0352",
+      "source_index": 352,
+      "logical_index": 364,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0352"
+    },
+    {
+      "id": "apex_snow_0353",
+      "name": "Apex Pattern 0353",
+      "source_index": 353,
+      "logical_index": 365,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0353"
+    },
+    {
+      "id": "apex_snow_0354",
+      "name": "Apex Pattern 0354",
+      "source_index": 354,
+      "logical_index": 366,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0354"
+    },
+    {
+      "id": "apex_snow_0355",
+      "name": "Apex Pattern 0355",
+      "source_index": 355,
+      "logical_index": 367,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0355"
+    },
+    {
+      "id": "apex_snow_0356",
+      "name": "Apex Pattern 0356",
+      "source_index": 356,
+      "logical_index": 368,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0356"
+    },
+    {
+      "id": "apex_snow_0357",
+      "name": "Apex Pattern 0357",
+      "source_index": 357,
+      "logical_index": 369,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0357"
+    },
+    {
+      "id": "apex_snow_0358",
+      "name": "Apex Pattern 0358",
+      "source_index": 358,
+      "logical_index": 370,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0358"
+    },
+    {
+      "id": "apex_snow_0359",
+      "name": "Apex Pattern 0359",
+      "source_index": 359,
+      "logical_index": 371,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0359"
+    },
+    {
+      "id": "apex_snow_0360",
+      "name": "Apex Pattern 0360",
+      "source_index": 360,
+      "logical_index": 372,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0360"
+    },
+    {
+      "id": "apex_snow_0361",
+      "name": "Apex Pattern 0361",
+      "source_index": 361,
+      "logical_index": 373,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0361"
+    },
+    {
+      "id": "apex_snow_0362",
+      "name": "Apex Pattern 0362",
+      "source_index": 362,
+      "logical_index": 374,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0362"
+    },
+    {
+      "id": "apex_snow_0363",
+      "name": "Apex Pattern 0363",
+      "source_index": 363,
+      "logical_index": 375,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0363"
+    },
+    {
+      "id": "apex_snow_0364",
+      "name": "Apex Pattern 0364",
+      "source_index": 364,
+      "logical_index": 376,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0364"
+    },
+    {
+      "id": "apex_snow_0365",
+      "name": "Apex Pattern 0365",
+      "source_index": 365,
+      "logical_index": 377,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0365"
+    },
+    {
+      "id": "apex_snow_0366",
+      "name": "Apex Pattern 0366",
+      "source_index": 366,
+      "logical_index": 378,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0366"
+    },
+    {
+      "id": "apex_snow_0367",
+      "name": "Apex Pattern 0367",
+      "source_index": 367,
+      "logical_index": 379,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0367"
+    },
+    {
+      "id": "apex_snow_0368",
+      "name": "Apex Pattern 0368",
+      "source_index": 368,
+      "logical_index": 380,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0368"
+    },
+    {
+      "id": "apex_snow_0369",
+      "name": "Apex Pattern 0369",
+      "source_index": 369,
+      "logical_index": 381,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0369"
+    },
+    {
+      "id": "apex_snow_0370",
+      "name": "Apex Pattern 0370",
+      "source_index": 370,
+      "logical_index": 382,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0370"
+    },
+    {
+      "id": "apex_snow_0372",
+      "name": "Apex Pattern 0372",
+      "source_index": 372,
+      "logical_index": 383,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0372"
+    },
+    {
+      "id": "apex_snow_0373",
+      "name": "Apex Pattern 0373",
+      "source_index": 373,
+      "logical_index": 384,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0373"
+    },
+    {
+      "id": "apex_snow_0374",
+      "name": "Apex Pattern 0374",
+      "source_index": 374,
+      "logical_index": 385,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0374"
+    },
+    {
+      "id": "apex_snow_0375",
+      "name": "Apex Pattern 0375",
+      "source_index": 375,
+      "logical_index": 386,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0375"
+    },
+    {
+      "id": "apex_snow_0376",
+      "name": "Apex Pattern 0376",
+      "source_index": 376,
+      "logical_index": 387,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0376"
+    },
+    {
+      "id": "apex_snow_0377",
+      "name": "Apex Pattern 0377",
+      "source_index": 377,
+      "logical_index": 388,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0377"
+    },
+    {
+      "id": "apex_snow_0378",
+      "name": "Apex Pattern 0378",
+      "source_index": 378,
+      "logical_index": 389,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0378"
+    },
+    {
+      "id": "apex_snow_0379",
+      "name": "Apex Pattern 0379",
+      "source_index": 379,
+      "logical_index": 390,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0379"
+    },
+    {
+      "id": "apex_snow_0380",
+      "name": "Apex Pattern 0380",
+      "source_index": 380,
+      "logical_index": 391,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0380"
+    },
+    {
+      "id": "apex_snow_0381",
+      "name": "Apex Pattern 0381",
+      "source_index": 381,
+      "logical_index": 392,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0381"
+    },
+    {
+      "id": "apex_snow_0382",
+      "name": "Apex Pattern 0382",
+      "source_index": 382,
+      "logical_index": 393,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0382"
+    },
+    {
+      "id": "apex_snow_0383",
+      "name": "Apex Pattern 0383",
+      "source_index": 383,
+      "logical_index": 394,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0383"
+    },
+    {
+      "id": "apex_snow_0384",
+      "name": "Apex Pattern 0384",
+      "source_index": 384,
+      "logical_index": 395,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0384"
+    },
+    {
+      "id": "apex_snow_0385",
+      "name": "Apex Pattern 0385",
+      "source_index": 385,
+      "logical_index": 396,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0385"
+    },
+    {
+      "id": "apex_snow_0386",
+      "name": "Apex Pattern 0386",
+      "source_index": 386,
+      "logical_index": 397,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0386"
+    },
+    {
+      "id": "apex_snow_0387",
+      "name": "Apex Pattern 0387",
+      "source_index": 387,
+      "logical_index": 398,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0387"
+    },
+    {
+      "id": "apex_snow_0388",
+      "name": "Apex Pattern 0388",
+      "source_index": 388,
+      "logical_index": 399,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0388"
+    },
+    {
+      "id": "apex_snow_0389",
+      "name": "Apex Pattern 0389",
+      "source_index": 389,
+      "logical_index": 400,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0389"
+    },
+    {
+      "id": "apex_snow_0390",
+      "name": "Apex Pattern 0390",
+      "source_index": 390,
+      "logical_index": 401,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0390"
+    },
+    {
+      "id": "apex_snow_0391",
+      "name": "Apex Pattern 0391",
+      "source_index": 391,
+      "logical_index": 402,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0391"
+    },
+    {
+      "id": "apex_snow_0392",
+      "name": "Apex Pattern 0392",
+      "source_index": 392,
+      "logical_index": 403,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0392"
+    },
+    {
+      "id": "apex_snow_0393",
+      "name": "Apex Pattern 0393",
+      "source_index": 393,
+      "logical_index": 404,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0393"
+    },
+    {
+      "id": "apex_snow_0394",
+      "name": "Apex Pattern 0394",
+      "source_index": 394,
+      "logical_index": 405,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0394"
+    },
+    {
+      "id": "apex_snow_0395",
+      "name": "Apex Pattern 0395",
+      "source_index": 395,
+      "logical_index": 406,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0395"
+    },
+    {
+      "id": "apex_snow_0396",
+      "name": "Apex Pattern 0396",
+      "source_index": 396,
+      "logical_index": 407,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0396"
+    },
+    {
+      "id": "apex_snow_0397",
+      "name": "Apex Pattern 0397",
+      "source_index": 397,
+      "logical_index": 408,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0397"
+    },
+    {
+      "id": "apex_snow_0398",
+      "name": "Apex Pattern 0398",
+      "source_index": 398,
+      "logical_index": 409,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0398"
+    },
+    {
+      "id": "apex_snow_0399",
+      "name": "Apex Pattern 0399",
+      "source_index": 399,
+      "logical_index": 410,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0399"
+    },
+    {
+      "id": "apex_snow_0400",
+      "name": "Apex Pattern 0400",
+      "source_index": 400,
+      "logical_index": 411,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0400"
+    },
+    {
+      "id": "apex_snow_0401",
+      "name": "Apex Pattern 0401",
+      "source_index": 401,
+      "logical_index": 412,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0401"
+    },
+    {
+      "id": "apex_snow_0402",
+      "name": "Apex Pattern 0402",
+      "source_index": 402,
+      "logical_index": 413,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0402"
+    },
+    {
+      "id": "apex_snow_0403",
+      "name": "Apex Pattern 0403",
+      "source_index": 403,
+      "logical_index": 414,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0403"
+    },
+    {
+      "id": "apex_snow_0404",
+      "name": "Apex Pattern 0404",
+      "source_index": 404,
+      "logical_index": 415,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0404"
+    },
+    {
+      "id": "apex_snow_0405",
+      "name": "Apex Pattern 0405",
+      "source_index": 405,
+      "logical_index": 416,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0405"
+    },
+    {
+      "id": "apex_snow_0406",
+      "name": "Apex Pattern 0406",
+      "source_index": 406,
+      "logical_index": 417,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0406"
+    },
+    {
+      "id": "apex_snow_0407",
+      "name": "Apex Pattern 0407",
+      "source_index": 407,
+      "logical_index": 418,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0407"
+    },
+    {
+      "id": "apex_snow_0408",
+      "name": "Apex Pattern 0408",
+      "source_index": 408,
+      "logical_index": 419,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0408"
+    },
+    {
+      "id": "apex_snow_0409",
+      "name": "Apex Pattern 0409",
+      "source_index": 409,
+      "logical_index": 420,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0409"
+    },
+    {
+      "id": "apex_snow_0410",
+      "name": "Apex Pattern 0410",
+      "source_index": 410,
+      "logical_index": 421,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0410"
+    },
+    {
+      "id": "apex_snow_0411",
+      "name": "Apex Pattern 0411",
+      "source_index": 411,
+      "logical_index": 422,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0411"
+    },
+    {
+      "id": "apex_snow_0412",
+      "name": "Apex Pattern 0412",
+      "source_index": 412,
+      "logical_index": 423,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0412"
+    },
+    {
+      "id": "apex_snow_0413",
+      "name": "Apex Pattern 0413",
+      "source_index": 413,
+      "logical_index": 424,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0413"
+    },
+    {
+      "id": "apex_snow_0414",
+      "name": "Apex Pattern 0414",
+      "source_index": 414,
+      "logical_index": 425,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0414"
+    },
+    {
+      "id": "apex_snow_0415",
+      "name": "Apex Pattern 0415",
+      "source_index": 415,
+      "logical_index": 426,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0415"
+    },
+    {
+      "id": "apex_snow_0416",
+      "name": "Apex Pattern 0416",
+      "source_index": 416,
+      "logical_index": 427,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0416"
+    },
+    {
+      "id": "apex_snow_0417",
+      "name": "Apex Pattern 0417",
+      "source_index": 417,
+      "logical_index": 428,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0417"
+    },
+    {
+      "id": "apex_snow_0418",
+      "name": "Apex Pattern 0418",
+      "source_index": 418,
+      "logical_index": 429,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0418"
+    },
+    {
+      "id": "apex_snow_0419",
+      "name": "Apex Pattern 0419",
+      "source_index": 419,
+      "logical_index": 430,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0419"
+    },
+    {
+      "id": "apex_snow_0420",
+      "name": "Apex Pattern 0420",
+      "source_index": 420,
+      "logical_index": 431,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0420"
+    },
+    {
+      "id": "apex_snow_0421",
+      "name": "Apex Pattern 0421",
+      "source_index": 421,
+      "logical_index": 432,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0421"
+    },
+    {
+      "id": "apex_snow_0422",
+      "name": "Apex Pattern 0422",
+      "source_index": 422,
+      "logical_index": 433,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0422"
+    },
+    {
+      "id": "apex_snow_0423",
+      "name": "Apex Pattern 0423",
+      "source_index": 423,
+      "logical_index": 434,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0423"
+    },
+    {
+      "id": "apex_snow_0424",
+      "name": "Apex Pattern 0424",
+      "source_index": 424,
+      "logical_index": 435,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0424"
+    },
+    {
+      "id": "apex_snow_0425",
+      "name": "Apex Pattern 0425",
+      "source_index": 425,
+      "logical_index": 436,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0425"
+    },
+    {
+      "id": "apex_snow_0426",
+      "name": "Apex Pattern 0426",
+      "source_index": 426,
+      "logical_index": 437,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0426"
+    },
+    {
+      "id": "apex_snow_0427",
+      "name": "Apex Pattern 0427",
+      "source_index": 427,
+      "logical_index": 438,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0427"
+    },
+    {
+      "id": "apex_snow_0428",
+      "name": "Apex Pattern 0428",
+      "source_index": 428,
+      "logical_index": 439,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0428"
+    },
+    {
+      "id": "apex_snow_0429",
+      "name": "Apex Pattern 0429",
+      "source_index": 429,
+      "logical_index": 440,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0429"
+    },
+    {
+      "id": "apex_snow_0430",
+      "name": "Apex Pattern 0430",
+      "source_index": 430,
+      "logical_index": 441,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0430"
+    },
+    {
+      "id": "apex_snow_0431",
+      "name": "Apex Pattern 0431",
+      "source_index": 431,
+      "logical_index": 442,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0431"
+    },
+    {
+      "id": "apex_snow_0432",
+      "name": "Apex Pattern 0432",
+      "source_index": 432,
+      "logical_index": 443,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0432"
+    },
+    {
+      "id": "apex_snow_0433",
+      "name": "Apex Pattern 0433",
+      "source_index": 433,
+      "logical_index": 444,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0433"
+    },
+    {
+      "id": "apex_snow_0434",
+      "name": "Apex Pattern 0434",
+      "source_index": 434,
+      "logical_index": 445,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0434"
+    },
+    {
+      "id": "apex_snow_0435",
+      "name": "Apex Pattern 0435",
+      "source_index": 435,
+      "logical_index": 446,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0435"
+    },
+    {
+      "id": "apex_snow_0436",
+      "name": "Apex Pattern 0436",
+      "source_index": 436,
+      "logical_index": 447,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0436"
+    },
+    {
+      "id": "apex_snow_0437",
+      "name": "Apex Pattern 0437",
+      "source_index": 437,
+      "logical_index": 448,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0437"
+    },
+    {
+      "id": "apex_snow_0438",
+      "name": "Apex Pattern 0438",
+      "source_index": 438,
+      "logical_index": 449,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0438"
+    },
+    {
+      "id": "apex_snow_0439",
+      "name": "Apex Pattern 0439",
+      "source_index": 439,
+      "logical_index": 450,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0439"
+    },
+    {
+      "id": "apex_snow_0440",
+      "name": "Apex Pattern 0440",
+      "source_index": 440,
+      "logical_index": 451,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0440"
+    },
+    {
+      "id": "apex_snow_0442",
+      "name": "Apex Pattern 0442",
+      "source_index": 442,
+      "logical_index": 452,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0442"
+    },
+    {
+      "id": "apex_snow_0443",
+      "name": "Apex Pattern 0443",
+      "source_index": 443,
+      "logical_index": 453,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0443"
+    },
+    {
+      "id": "apex_snow_0444",
+      "name": "Apex Pattern 0444",
+      "source_index": 444,
+      "logical_index": 454,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0444"
+    },
+    {
+      "id": "apex_snow_0445",
+      "name": "Apex Pattern 0445",
+      "source_index": 445,
+      "logical_index": 455,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0445"
+    },
+    {
+      "id": "apex_snow_0446",
+      "name": "Apex Pattern 0446",
+      "source_index": 446,
+      "logical_index": 456,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0446"
+    },
+    {
+      "id": "apex_snow_0447",
+      "name": "Apex Pattern 0447",
+      "source_index": 447,
+      "logical_index": 457,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0447"
+    },
+    {
+      "id": "apex_snow_0448",
+      "name": "Apex Pattern 0448",
+      "source_index": 448,
+      "logical_index": 458,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0448"
+    },
+    {
+      "id": "apex_snow_0449",
+      "name": "Apex Pattern 0449",
+      "source_index": 449,
+      "logical_index": 459,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0449"
+    },
+    {
+      "id": "apex_snow_0450",
+      "name": "Apex Pattern 0450",
+      "source_index": 450,
+      "logical_index": 460,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0450"
+    },
+    {
+      "id": "apex_snow_0451",
+      "name": "Apex Pattern 0451",
+      "source_index": 451,
+      "logical_index": 461,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0451"
+    },
+    {
+      "id": "apex_snow_0452",
+      "name": "Apex Pattern 0452",
+      "source_index": 452,
+      "logical_index": 462,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0452"
+    },
+    {
+      "id": "apex_snow_0453",
+      "name": "Apex Pattern 0453",
+      "source_index": 453,
+      "logical_index": 463,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0453"
+    },
+    {
+      "id": "apex_snow_0454",
+      "name": "Apex Pattern 0454",
+      "source_index": 454,
+      "logical_index": 464,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0454"
+    },
+    {
+      "id": "apex_snow_0455",
+      "name": "Apex Pattern 0455",
+      "source_index": 455,
+      "logical_index": 465,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0455"
+    },
+    {
+      "id": "apex_snow_0456",
+      "name": "Apex Pattern 0456",
+      "source_index": 456,
+      "logical_index": 466,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0456"
+    },
+    {
+      "id": "apex_snow_0457",
+      "name": "Apex Pattern 0457",
+      "source_index": 457,
+      "logical_index": 467,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0457"
+    },
+    {
+      "id": "apex_snow_0458",
+      "name": "Apex Pattern 0458",
+      "source_index": 458,
+      "logical_index": 468,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0458"
+    },
+    {
+      "id": "apex_snow_0459",
+      "name": "Apex Pattern 0459",
+      "source_index": 459,
+      "logical_index": 469,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0459"
+    },
+    {
+      "id": "apex_snow_0460",
+      "name": "Apex Pattern 0460",
+      "source_index": 460,
+      "logical_index": 470,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0460"
+    },
+    {
+      "id": "apex_snow_0461",
+      "name": "Apex Pattern 0461",
+      "source_index": 461,
+      "logical_index": 471,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0461"
+    },
+    {
+      "id": "apex_snow_0462",
+      "name": "Apex Pattern 0462",
+      "source_index": 462,
+      "logical_index": 472,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0462"
+    },
+    {
+      "id": "apex_snow_0463",
+      "name": "Apex Pattern 0463",
+      "source_index": 463,
+      "logical_index": 473,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0463"
+    },
+    {
+      "id": "apex_snow_0464",
+      "name": "Apex Pattern 0464",
+      "source_index": 464,
+      "logical_index": 474,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0464"
+    },
+    {
+      "id": "apex_snow_0465",
+      "name": "Apex Pattern 0465",
+      "source_index": 465,
+      "logical_index": 475,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0465"
+    },
+    {
+      "id": "apex_snow_0466",
+      "name": "Apex Pattern 0466",
+      "source_index": 466,
+      "logical_index": 476,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0466"
+    },
+    {
+      "id": "apex_snow_0467",
+      "name": "Apex Pattern 0467",
+      "source_index": 467,
+      "logical_index": 477,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0467"
+    },
+    {
+      "id": "apex_snow_0468",
+      "name": "Apex Pattern 0468",
+      "source_index": 468,
+      "logical_index": 478,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0468"
+    },
+    {
+      "id": "apex_snow_0469",
+      "name": "Apex Pattern 0469",
+      "source_index": 469,
+      "logical_index": 479,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0469"
+    },
+    {
+      "id": "apex_snow_0470",
+      "name": "Apex Pattern 0470",
+      "source_index": 470,
+      "logical_index": 480,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0470"
+    },
+    {
+      "id": "apex_snow_0471",
+      "name": "Apex Pattern 0471",
+      "source_index": 471,
+      "logical_index": 481,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0471"
+    },
+    {
+      "id": "apex_snow_0472",
+      "name": "Apex Pattern 0472",
+      "source_index": 472,
+      "logical_index": 482,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0472"
+    },
+    {
+      "id": "apex_snow_0473",
+      "name": "Apex Pattern 0473",
+      "source_index": 473,
+      "logical_index": 483,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0473"
+    },
+    {
+      "id": "apex_snow_0474",
+      "name": "Apex Pattern 0474",
+      "source_index": 474,
+      "logical_index": 484,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0474"
+    },
+    {
+      "id": "apex_snow_0475",
+      "name": "Apex Pattern 0475",
+      "source_index": 475,
+      "logical_index": 485,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0475"
+    },
+    {
+      "id": "apex_snow_0476",
+      "name": "Apex Pattern 0476",
+      "source_index": 476,
+      "logical_index": 486,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0476"
+    },
+    {
+      "id": "apex_snow_0477",
+      "name": "Apex Pattern 0477",
+      "source_index": 477,
+      "logical_index": 487,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0477"
+    },
+    {
+      "id": "apex_snow_0478",
+      "name": "Apex Pattern 0478",
+      "source_index": 478,
+      "logical_index": 488,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0478"
+    },
+    {
+      "id": "apex_snow_0479",
+      "name": "Apex Pattern 0479",
+      "source_index": 479,
+      "logical_index": 489,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0479"
+    },
+    {
+      "id": "apex_snow_0480",
+      "name": "Apex Pattern 0480",
+      "source_index": 480,
+      "logical_index": 490,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0480"
+    },
+    {
+      "id": "apex_snow_0481",
+      "name": "Apex Pattern 0481",
+      "source_index": 481,
+      "logical_index": 491,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0481"
+    },
+    {
+      "id": "apex_snow_0482",
+      "name": "Apex Pattern 0482",
+      "source_index": 482,
+      "logical_index": 492,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0482"
+    },
+    {
+      "id": "apex_snow_0483",
+      "name": "Apex Pattern 0483",
+      "source_index": 483,
+      "logical_index": 493,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0483"
+    },
+    {
+      "id": "apex_snow_0484",
+      "name": "Apex Pattern 0484",
+      "source_index": 484,
+      "logical_index": 494,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0484"
+    },
+    {
+      "id": "apex_snow_0485",
+      "name": "Apex Pattern 0485",
+      "source_index": 485,
+      "logical_index": 495,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0485"
+    },
+    {
+      "id": "apex_snow_0486",
+      "name": "Apex Pattern 0486",
+      "source_index": 486,
+      "logical_index": 496,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0486"
+    },
+    {
+      "id": "apex_snow_0487",
+      "name": "Apex Pattern 0487",
+      "source_index": 487,
+      "logical_index": 497,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0487"
+    },
+    {
+      "id": "apex_snow_0488",
+      "name": "Apex Pattern 0488",
+      "source_index": 488,
+      "logical_index": 498,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0488"
+    },
+    {
+      "id": "apex_snow_0489",
+      "name": "Apex Pattern 0489",
+      "source_index": 489,
+      "logical_index": 499,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0489"
+    },
+    {
+      "id": "apex_snow_0490",
+      "name": "Apex Pattern 0490",
+      "source_index": 490,
+      "logical_index": 500,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0490"
+    },
+    {
+      "id": "apex_snow_0491",
+      "name": "Apex Pattern 0491",
+      "source_index": 491,
+      "logical_index": 501,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0491"
+    },
+    {
+      "id": "apex_snow_0492",
+      "name": "Apex Pattern 0492",
+      "source_index": 492,
+      "logical_index": 502,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0492"
+    },
+    {
+      "id": "apex_snow_0494",
+      "name": "Apex Pattern 0494",
+      "source_index": 494,
+      "logical_index": 503,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0494"
+    },
+    {
+      "id": "apex_snow_0495",
+      "name": "Apex Pattern 0495",
+      "source_index": 495,
+      "logical_index": 504,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0495"
+    },
+    {
+      "id": "apex_snow_0496",
+      "name": "Apex Pattern 0496",
+      "source_index": 496,
+      "logical_index": 505,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0496"
+    },
+    {
+      "id": "apex_snow_0497",
+      "name": "Apex Pattern 0497",
+      "source_index": 497,
+      "logical_index": 506,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0497"
+    },
+    {
+      "id": "apex_snow_0498",
+      "name": "Apex Pattern 0498",
+      "source_index": 498,
+      "logical_index": 507,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0498"
+    },
+    {
+      "id": "apex_snow_0499",
+      "name": "Apex Pattern 0499",
+      "source_index": 499,
+      "logical_index": 508,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0499"
+    },
+    {
+      "id": "apex_snow_0500",
+      "name": "Apex Pattern 0500",
+      "source_index": 500,
+      "logical_index": 509,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0500"
+    },
+    {
+      "id": "apex_snow_0501",
+      "name": "Apex Pattern 0501",
+      "source_index": 501,
+      "logical_index": 510,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0501"
+    },
+    {
+      "id": "apex_snow_0502",
+      "name": "Apex Pattern 0502",
+      "source_index": 502,
+      "logical_index": 511,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0502"
+    },
+    {
+      "id": "apex_snow_0503",
+      "name": "Apex Pattern 0503",
+      "source_index": 503,
+      "logical_index": 512,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0503"
+    },
+    {
+      "id": "apex_snow_0504",
+      "name": "Apex Pattern 0504",
+      "source_index": 504,
+      "logical_index": 513,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0504"
+    },
+    {
+      "id": "apex_snow_0505",
+      "name": "Apex Pattern 0505",
+      "source_index": 505,
+      "logical_index": 514,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0505"
+    },
+    {
+      "id": "apex_snow_0507",
+      "name": "Apex Pattern 0507",
+      "source_index": 507,
+      "logical_index": 515,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0507"
+    },
+    {
+      "id": "apex_snow_0508",
+      "name": "Apex Pattern 0508",
+      "source_index": 508,
+      "logical_index": 516,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0508"
+    },
+    {
+      "id": "apex_snow_0509",
+      "name": "Apex Pattern 0509",
+      "source_index": 509,
+      "logical_index": 517,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0509"
+    },
+    {
+      "id": "apex_snow_0510",
+      "name": "Apex Pattern 0510",
+      "source_index": 510,
+      "logical_index": 518,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0510"
+    },
+    {
+      "id": "apex_snow_0511",
+      "name": "Apex Pattern 0511",
+      "source_index": 511,
+      "logical_index": 519,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0511"
+    },
+    {
+      "id": "apex_snow_0512",
+      "name": "Apex Pattern 0512",
+      "source_index": 512,
+      "logical_index": 520,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0512"
+    },
+    {
+      "id": "apex_snow_0513",
+      "name": "Apex Pattern 0513",
+      "source_index": 513,
+      "logical_index": 521,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0513"
+    },
+    {
+      "id": "apex_snow_0514",
+      "name": "Apex Pattern 0514",
+      "source_index": 514,
+      "logical_index": 522,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0514"
+    },
+    {
+      "id": "apex_snow_0515",
+      "name": "Apex Pattern 0515",
+      "source_index": 515,
+      "logical_index": 523,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0515"
+    },
+    {
+      "id": "apex_snow_0516",
+      "name": "Apex Pattern 0516",
+      "source_index": 516,
+      "logical_index": 524,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0516"
+    },
+    {
+      "id": "apex_snow_0517",
+      "name": "Apex Pattern 0517",
+      "source_index": 517,
+      "logical_index": 525,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0517"
+    },
+    {
+      "id": "apex_snow_0518",
+      "name": "Apex Pattern 0518",
+      "source_index": 518,
+      "logical_index": 526,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0518"
+    },
+    {
+      "id": "apex_snow_0519",
+      "name": "Apex Pattern 0519",
+      "source_index": 519,
+      "logical_index": 527,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0519"
+    },
+    {
+      "id": "apex_snow_0520",
+      "name": "Apex Pattern 0520",
+      "source_index": 520,
+      "logical_index": 528,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0520"
+    },
+    {
+      "id": "apex_snow_0521",
+      "name": "Apex Pattern 0521",
+      "source_index": 521,
+      "logical_index": 529,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0521"
+    },
+    {
+      "id": "apex_snow_0522",
+      "name": "Apex Pattern 0522",
+      "source_index": 522,
+      "logical_index": 530,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0522"
+    },
+    {
+      "id": "apex_snow_0523",
+      "name": "Apex Pattern 0523",
+      "source_index": 523,
+      "logical_index": 531,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0523"
+    },
+    {
+      "id": "apex_snow_0524",
+      "name": "Apex Pattern 0524",
+      "source_index": 524,
+      "logical_index": 532,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0524"
+    },
+    {
+      "id": "apex_snow_0525",
+      "name": "Apex Pattern 0525",
+      "source_index": 525,
+      "logical_index": 533,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0525"
+    },
+    {
+      "id": "apex_snow_0526",
+      "name": "Apex Pattern 0526",
+      "source_index": 526,
+      "logical_index": 534,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0526"
+    },
+    {
+      "id": "apex_snow_0527",
+      "name": "Apex Pattern 0527",
+      "source_index": 527,
+      "logical_index": 535,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0527"
+    },
+    {
+      "id": "apex_snow_0528",
+      "name": "Apex Pattern 0528",
+      "source_index": 528,
+      "logical_index": 536,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0528"
+    },
+    {
+      "id": "apex_snow_0529",
+      "name": "Apex Pattern 0529",
+      "source_index": 529,
+      "logical_index": 537,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0529"
+    },
+    {
+      "id": "apex_snow_0530",
+      "name": "Apex Pattern 0530",
+      "source_index": 530,
+      "logical_index": 538,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0530"
+    },
+    {
+      "id": "apex_snow_0531",
+      "name": "Apex Pattern 0531",
+      "source_index": 531,
+      "logical_index": 539,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0531"
+    },
+    {
+      "id": "apex_snow_0533",
+      "name": "Apex Pattern 0533",
+      "source_index": 533,
+      "logical_index": 540,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0533"
+    },
+    {
+      "id": "apex_snow_0534",
+      "name": "Apex Pattern 0534",
+      "source_index": 534,
+      "logical_index": 541,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0534"
+    },
+    {
+      "id": "apex_snow_0535",
+      "name": "Apex Pattern 0535",
+      "source_index": 535,
+      "logical_index": 542,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0535"
+    },
+    {
+      "id": "apex_snow_0536",
+      "name": "Apex Pattern 0536",
+      "source_index": 536,
+      "logical_index": 543,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0536"
+    },
+    {
+      "id": "apex_snow_0537",
+      "name": "Apex Pattern 0537",
+      "source_index": 537,
+      "logical_index": 544,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0537"
+    },
+    {
+      "id": "apex_snow_0538",
+      "name": "Apex Pattern 0538",
+      "source_index": 538,
+      "logical_index": 545,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0538"
+    },
+    {
+      "id": "apex_snow_0540",
+      "name": "Apex Pattern 0540",
+      "source_index": 540,
+      "logical_index": 546,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0540"
+    },
+    {
+      "id": "apex_snow_0541",
+      "name": "Apex Pattern 0541",
+      "source_index": 541,
+      "logical_index": 547,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0541"
+    },
+    {
+      "id": "apex_snow_0542",
+      "name": "Apex Pattern 0542",
+      "source_index": 542,
+      "logical_index": 548,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0542"
+    },
+    {
+      "id": "apex_snow_0543",
+      "name": "Apex Pattern 0543",
+      "source_index": 543,
+      "logical_index": 549,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0543"
+    },
+    {
+      "id": "apex_snow_0544",
+      "name": "Apex Pattern 0544",
+      "source_index": 544,
+      "logical_index": 550,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0544"
+    },
+    {
+      "id": "apex_snow_0545",
+      "name": "Apex Pattern 0545",
+      "source_index": 545,
+      "logical_index": 551,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0545"
+    },
+    {
+      "id": "apex_snow_0546",
+      "name": "Apex Pattern 0546",
+      "source_index": 546,
+      "logical_index": 552,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0546"
+    },
+    {
+      "id": "apex_snow_0547",
+      "name": "Apex Pattern 0547",
+      "source_index": 547,
+      "logical_index": 553,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0547"
+    },
+    {
+      "id": "apex_snow_0548",
+      "name": "Apex Pattern 0548",
+      "source_index": 548,
+      "logical_index": 554,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0548"
+    },
+    {
+      "id": "apex_snow_0549",
+      "name": "Apex Pattern 0549",
+      "source_index": 549,
+      "logical_index": 555,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0549"
+    },
+    {
+      "id": "apex_snow_0550",
+      "name": "Apex Pattern 0550",
+      "source_index": 550,
+      "logical_index": 556,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0550"
+    },
+    {
+      "id": "apex_snow_0551",
+      "name": "Apex Pattern 0551",
+      "source_index": 551,
+      "logical_index": 557,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0551"
+    },
+    {
+      "id": "apex_snow_0552",
+      "name": "Apex Pattern 0552",
+      "source_index": 552,
+      "logical_index": 558,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0552"
+    },
+    {
+      "id": "apex_snow_0553",
+      "name": "Apex Pattern 0553",
+      "source_index": 553,
+      "logical_index": 559,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0553"
+    },
+    {
+      "id": "apex_snow_0554",
+      "name": "Apex Pattern 0554",
+      "source_index": 554,
+      "logical_index": 560,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0554"
+    },
+    {
+      "id": "apex_snow_0555",
+      "name": "Apex Pattern 0555",
+      "source_index": 555,
+      "logical_index": 561,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0555"
+    },
+    {
+      "id": "apex_snow_0556",
+      "name": "Apex Pattern 0556",
+      "source_index": 556,
+      "logical_index": 562,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0556"
+    },
+    {
+      "id": "apex_snow_0557",
+      "name": "Apex Pattern 0557",
+      "source_index": 557,
+      "logical_index": 563,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0557"
+    },
+    {
+      "id": "apex_snow_0558",
+      "name": "Apex Pattern 0558",
+      "source_index": 558,
+      "logical_index": 564,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0558"
+    },
+    {
+      "id": "apex_snow_0559",
+      "name": "Apex Pattern 0559",
+      "source_index": 559,
+      "logical_index": 565,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0559"
+    },
+    {
+      "id": "apex_snow_0560",
+      "name": "Apex Pattern 0560",
+      "source_index": 560,
+      "logical_index": 566,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0560"
+    },
+    {
+      "id": "apex_snow_0561",
+      "name": "Apex Pattern 0561",
+      "source_index": 561,
+      "logical_index": 567,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0561"
+    },
+    {
+      "id": "apex_snow_0562",
+      "name": "Apex Pattern 0562",
+      "source_index": 562,
+      "logical_index": 568,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0562"
+    },
+    {
+      "id": "apex_snow_0563",
+      "name": "Apex Pattern 0563",
+      "source_index": 563,
+      "logical_index": 569,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0563"
+    },
+    {
+      "id": "apex_snow_0564",
+      "name": "Apex Pattern 0564",
+      "source_index": 564,
+      "logical_index": 570,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0564"
+    },
+    {
+      "id": "apex_snow_0565",
+      "name": "Apex Pattern 0565",
+      "source_index": 565,
+      "logical_index": 571,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0565"
+    },
+    {
+      "id": "apex_snow_0566",
+      "name": "Apex Pattern 0566",
+      "source_index": 566,
+      "logical_index": 572,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0566"
+    },
+    {
+      "id": "apex_snow_0567",
+      "name": "Apex Pattern 0567",
+      "source_index": 567,
+      "logical_index": 573,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0567"
+    },
+    {
+      "id": "apex_snow_0568",
+      "name": "Apex Pattern 0568",
+      "source_index": 568,
+      "logical_index": 574,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0568"
+    },
+    {
+      "id": "apex_snow_0569",
+      "name": "Apex Pattern 0569",
+      "source_index": 569,
+      "logical_index": 575,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0569"
+    },
+    {
+      "id": "apex_snow_0570",
+      "name": "Apex Pattern 0570",
+      "source_index": 570,
+      "logical_index": 576,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0570"
+    },
+    {
+      "id": "apex_snow_0571",
+      "name": "Apex Pattern 0571",
+      "source_index": 571,
+      "logical_index": 577,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0571"
+    },
+    {
+      "id": "apex_snow_0572",
+      "name": "Apex Pattern 0572",
+      "source_index": 572,
+      "logical_index": 578,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0572"
+    },
+    {
+      "id": "apex_snow_0573",
+      "name": "Apex Pattern 0573",
+      "source_index": 573,
+      "logical_index": 579,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0573"
+    },
+    {
+      "id": "apex_snow_0574",
+      "name": "Apex Pattern 0574",
+      "source_index": 574,
+      "logical_index": 580,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0574"
+    },
+    {
+      "id": "apex_snow_0575",
+      "name": "Apex Pattern 0575",
+      "source_index": 575,
+      "logical_index": 581,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0575"
+    },
+    {
+      "id": "apex_snow_0576",
+      "name": "Apex Pattern 0576",
+      "source_index": 576,
+      "logical_index": 582,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0576"
+    },
+    {
+      "id": "apex_snow_0577",
+      "name": "Apex Pattern 0577",
+      "source_index": 577,
+      "logical_index": 583,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0577"
+    },
+    {
+      "id": "apex_snow_0578",
+      "name": "Apex Pattern 0578",
+      "source_index": 578,
+      "logical_index": 584,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0578"
+    },
+    {
+      "id": "apex_snow_0579",
+      "name": "Apex Pattern 0579",
+      "source_index": 579,
+      "logical_index": 585,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0579"
+    },
+    {
+      "id": "apex_snow_0580",
+      "name": "Apex Pattern 0580",
+      "source_index": 580,
+      "logical_index": 586,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0580"
+    },
+    {
+      "id": "apex_snow_0581",
+      "name": "Apex Pattern 0581",
+      "source_index": 581,
+      "logical_index": 587,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0581"
+    },
+    {
+      "id": "apex_snow_0583",
+      "name": "Apex Pattern 0583",
+      "source_index": 583,
+      "logical_index": 588,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0583"
+    },
+    {
+      "id": "apex_snow_0584",
+      "name": "Apex Pattern 0584",
+      "source_index": 584,
+      "logical_index": 589,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0584"
+    },
+    {
+      "id": "apex_snow_0585",
+      "name": "Apex Pattern 0585",
+      "source_index": 585,
+      "logical_index": 590,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0585"
+    },
+    {
+      "id": "apex_snow_0587",
+      "name": "Apex Pattern 0587",
+      "source_index": 587,
+      "logical_index": 591,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0587"
+    },
+    {
+      "id": "apex_snow_0588",
+      "name": "Apex Pattern 0588",
+      "source_index": 588,
+      "logical_index": 592,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0588"
+    },
+    {
+      "id": "apex_snow_0589",
+      "name": "Apex Pattern 0589",
+      "source_index": 589,
+      "logical_index": 593,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0589"
+    },
+    {
+      "id": "apex_snow_0590",
+      "name": "Apex Pattern 0590",
+      "source_index": 590,
+      "logical_index": 594,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0590"
+    },
+    {
+      "id": "apex_snow_0591",
+      "name": "Apex Pattern 0591",
+      "source_index": 591,
+      "logical_index": 595,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0591"
+    },
+    {
+      "id": "apex_snow_0592",
+      "name": "Apex Pattern 0592",
+      "source_index": 592,
+      "logical_index": 596,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0592"
+    },
+    {
+      "id": "apex_snow_0593",
+      "name": "Apex Pattern 0593",
+      "source_index": 593,
+      "logical_index": 597,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0593"
+    },
+    {
+      "id": "apex_snow_0594",
+      "name": "Apex Pattern 0594",
+      "source_index": 594,
+      "logical_index": 598,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0594"
+    },
+    {
+      "id": "apex_snow_0595",
+      "name": "Apex Pattern 0595",
+      "source_index": 595,
+      "logical_index": 599,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0595"
+    },
+    {
+      "id": "apex_snow_0596",
+      "name": "Apex Pattern 0596",
+      "source_index": 596,
+      "logical_index": 600,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0596"
+    },
+    {
+      "id": "apex_snow_0597",
+      "name": "Apex Pattern 0597",
+      "source_index": 597,
+      "logical_index": 601,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0597"
+    },
+    {
+      "id": "apex_snow_0598",
+      "name": "Apex Pattern 0598",
+      "source_index": 598,
+      "logical_index": 602,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0598"
+    },
+    {
+      "id": "apex_snow_0599",
+      "name": "Apex Pattern 0599",
+      "source_index": 599,
+      "logical_index": 603,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0599"
+    },
+    {
+      "id": "apex_snow_0600",
+      "name": "Apex Pattern 0600",
+      "source_index": 600,
+      "logical_index": 604,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0600"
+    },
+    {
+      "id": "apex_snow_0601",
+      "name": "Apex Pattern 0601",
+      "source_index": 601,
+      "logical_index": 605,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0601"
+    },
+    {
+      "id": "apex_snow_0602",
+      "name": "Apex Pattern 0602",
+      "source_index": 602,
+      "logical_index": 606,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0602"
+    },
+    {
+      "id": "apex_snow_0603",
+      "name": "Apex Pattern 0603",
+      "source_index": 603,
+      "logical_index": 607,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0603"
+    },
+    {
+      "id": "apex_snow_0604",
+      "name": "Apex Pattern 0604",
+      "source_index": 604,
+      "logical_index": 608,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0604"
+    },
+    {
+      "id": "apex_snow_0605",
+      "name": "Apex Pattern 0605",
+      "source_index": 605,
+      "logical_index": 609,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0605"
+    },
+    {
+      "id": "apex_snow_0606",
+      "name": "Apex Pattern 0606",
+      "source_index": 606,
+      "logical_index": 610,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0606"
+    },
+    {
+      "id": "apex_snow_0607",
+      "name": "Apex Pattern 0607",
+      "source_index": 607,
+      "logical_index": 611,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0607"
+    },
+    {
+      "id": "apex_snow_0608",
+      "name": "Apex Pattern 0608",
+      "source_index": 608,
+      "logical_index": 612,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0608"
+    },
+    {
+      "id": "apex_snow_0609",
+      "name": "Apex Pattern 0609",
+      "source_index": 609,
+      "logical_index": 613,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0609"
+    },
+    {
+      "id": "apex_snow_0610",
+      "name": "Apex Pattern 0610",
+      "source_index": 610,
+      "logical_index": 614,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0610"
+    },
+    {
+      "id": "apex_snow_0611",
+      "name": "Apex Pattern 0611",
+      "source_index": 611,
+      "logical_index": 615,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0611"
+    },
+    {
+      "id": "apex_snow_0612",
+      "name": "Apex Pattern 0612",
+      "source_index": 612,
+      "logical_index": 616,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0612"
+    },
+    {
+      "id": "apex_snow_0613",
+      "name": "Apex Pattern 0613",
+      "source_index": 613,
+      "logical_index": 617,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0613"
+    },
+    {
+      "id": "apex_snow_0614",
+      "name": "Apex Pattern 0614",
+      "source_index": 614,
+      "logical_index": 618,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0614"
+    },
+    {
+      "id": "apex_snow_0615",
+      "name": "Apex Pattern 0615",
+      "source_index": 615,
+      "logical_index": 619,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0615"
+    },
+    {
+      "id": "apex_snow_0616",
+      "name": "Apex Pattern 0616",
+      "source_index": 616,
+      "logical_index": 620,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0616"
+    },
+    {
+      "id": "apex_snow_0617",
+      "name": "Apex Pattern 0617",
+      "source_index": 617,
+      "logical_index": 621,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0617"
+    },
+    {
+      "id": "apex_snow_0618",
+      "name": "Apex Pattern 0618",
+      "source_index": 618,
+      "logical_index": 622,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0618"
+    },
+    {
+      "id": "apex_snow_0619",
+      "name": "Apex Pattern 0619",
+      "source_index": 619,
+      "logical_index": 623,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0619"
+    },
+    {
+      "id": "apex_snow_0620",
+      "name": "Apex Pattern 0620",
+      "source_index": 620,
+      "logical_index": 624,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0620"
+    },
+    {
+      "id": "apex_snow_0621",
+      "name": "Apex Pattern 0621",
+      "source_index": 621,
+      "logical_index": 625,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0621"
+    },
+    {
+      "id": "apex_snow_0622",
+      "name": "Apex Pattern 0622",
+      "source_index": 622,
+      "logical_index": 626,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0622"
+    },
+    {
+      "id": "apex_snow_0623",
+      "name": "Apex Pattern 0623",
+      "source_index": 623,
+      "logical_index": 627,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0623"
+    },
+    {
+      "id": "apex_snow_0624",
+      "name": "Apex Pattern 0624",
+      "source_index": 624,
+      "logical_index": 628,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0624"
+    },
+    {
+      "id": "apex_snow_0625",
+      "name": "Apex Pattern 0625",
+      "source_index": 625,
+      "logical_index": 629,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0625"
+    },
+    {
+      "id": "apex_snow_0626",
+      "name": "Apex Pattern 0626",
+      "source_index": 626,
+      "logical_index": 630,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0626"
+    },
+    {
+      "id": "apex_snow_0627",
+      "name": "Apex Pattern 0627",
+      "source_index": 627,
+      "logical_index": 631,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0627"
+    },
+    {
+      "id": "apex_snow_0628",
+      "name": "Apex Pattern 0628",
+      "source_index": 628,
+      "logical_index": 632,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0628"
+    },
+    {
+      "id": "apex_snow_0629",
+      "name": "Apex Pattern 0629",
+      "source_index": 629,
+      "logical_index": 633,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0629"
+    },
+    {
+      "id": "apex_snow_0630",
+      "name": "Apex Pattern 0630",
+      "source_index": 630,
+      "logical_index": 634,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0630"
+    },
+    {
+      "id": "apex_snow_0632",
+      "name": "Apex Pattern 0632",
+      "source_index": 632,
+      "logical_index": 635,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0632"
+    },
+    {
+      "id": "apex_snow_0633",
+      "name": "Apex Pattern 0633",
+      "source_index": 633,
+      "logical_index": 636,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0633"
+    },
+    {
+      "id": "apex_snow_0634",
+      "name": "Apex Pattern 0634",
+      "source_index": 634,
+      "logical_index": 637,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0634"
+    },
+    {
+      "id": "apex_snow_0635",
+      "name": "Apex Pattern 0635",
+      "source_index": 635,
+      "logical_index": 638,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0635"
+    },
+    {
+      "id": "apex_snow_0636",
+      "name": "Apex Pattern 0636",
+      "source_index": 636,
+      "logical_index": 639,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0636"
+    },
+    {
+      "id": "apex_snow_0637",
+      "name": "Apex Pattern 0637",
+      "source_index": 637,
+      "logical_index": 640,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0637"
+    },
+    {
+      "id": "apex_snow_0638",
+      "name": "Apex Pattern 0638",
+      "source_index": 638,
+      "logical_index": 641,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0638"
+    },
+    {
+      "id": "apex_snow_0639",
+      "name": "Apex Pattern 0639",
+      "source_index": 639,
+      "logical_index": 642,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0639"
+    },
+    {
+      "id": "apex_snow_0640",
+      "name": "Apex Pattern 0640",
+      "source_index": 640,
+      "logical_index": 643,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0640"
+    },
+    {
+      "id": "apex_snow_0641",
+      "name": "Apex Pattern 0641",
+      "source_index": 641,
+      "logical_index": 644,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0641"
+    },
+    {
+      "id": "apex_snow_0642",
+      "name": "Apex Pattern 0642",
+      "source_index": 642,
+      "logical_index": 645,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0642"
+    },
+    {
+      "id": "apex_snow_0643",
+      "name": "Apex Pattern 0643",
+      "source_index": 643,
+      "logical_index": 646,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0643"
+    },
+    {
+      "id": "apex_snow_0644",
+      "name": "Apex Pattern 0644",
+      "source_index": 644,
+      "logical_index": 647,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0644"
+    },
+    {
+      "id": "apex_snow_0645",
+      "name": "Apex Pattern 0645",
+      "source_index": 645,
+      "logical_index": 648,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0645"
+    },
+    {
+      "id": "apex_snow_0646",
+      "name": "Apex Pattern 0646",
+      "source_index": 646,
+      "logical_index": 649,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0646"
+    },
+    {
+      "id": "apex_snow_0647",
+      "name": "Apex Pattern 0647",
+      "source_index": 647,
+      "logical_index": 650,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0647"
+    },
+    {
+      "id": "apex_snow_0648",
+      "name": "Apex Pattern 0648",
+      "source_index": 648,
+      "logical_index": 651,
+      "engine_index": null,
+      "classification": "COMMUNITY_APEX_UNKNOWN_FALLBACK",
+      "image": "rui/apx_camo/apx_0648"
+    }
+  ]
+}
