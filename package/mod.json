@@ -1,6 +1,6 @@
 {
   "Name": "Gaban.ApexCamos",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "LoadPriority": 2,
   "RequiredOnClient": false,
   "Description": "Adds 452 locally selectable camo patterns for weapons, pilots and Titans. Requires UnifiedUnlocks.",

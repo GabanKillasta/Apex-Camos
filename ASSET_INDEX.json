@@ -1,16 +1,16 @@
 {
   "package": "Apex_Camos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 108,
-      "sha256": "2ca06f59ba163599c2eec69806298c0e7d5363589ea06745d1899990012e916b"
+      "bytes": 283,
+      "sha256": "64fd13136620852546e016e0c62a0c8d30f4972ba07f5a29794d3b5a98f24908"
     },
     {
       "path": "icon.png",
-      "bytes": 124808,
-      "sha256": "7937714050b354f40468d9e2cd91fa65df11d266aef1f65e526fb3c9d965232a"
+      "bytes": 151650,
+      "sha256": "4716a49e097fe994770f0c16a87b7da5c520c52b665e4e61084b09ef535eb6b6"
     },
     {
       "path": "licenses/NorthstarMods-MIT.txt",
@@ -30,7 +30,7 @@
     {
       "path": "manifest.json",
       "bytes": 388,
-      "sha256": "932e84dd8f0049f290bac02fce77ea94b40b7dd4048e144c48674cd76e46154f"
+      "sha256": "b04c6c45d24e997b6413693a63e56da17a6b1ea097ebd6d2856299f53396dc15"
     },
     {
       "path": "mod/scripts/vscripts/_items.nut",
@@ -65,7 +65,7 @@
     {
       "path": "mod.json",
       "bytes": 8531,
-      "sha256": "c5bac56719d086ae13285d2e02c5f2f19c8a8acbec06c56fe4be173af1e42811"
+      "sha256": "59020597748d9df1d18ae3116a9f7122daefb56d1eeee209f18d50855b8dbd88"
     },
     {
       "path": "paks/apex_snow_0193.rpak",
@@ -464,8 +464,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1863,
-      "sha256": "c8d4342af6fc6037ac4f3c73bd3860202ade1138cc99ce19ae33179683c88f41"
+      "bytes": 1921,
+      "sha256": "3add2bc32bd789b2dc75dc65b2c10949a7028885c54842cd6bcbe731210738c0"
     },
     {
       "path": "sources/APEX-CATALOG.json",

@@ -8,7 +8,7 @@ Install through a mod manager. For manual installation, extract this ZIP into it
 
 ## Required base
 
-Requires `Gaban_killasta-UnifiedUnlocks-1.6.0` and the large-profile settings fix. Upload/install the dependencies first. Keep both the base and this add-on enabled. Remove the old combined ApexTest package. The add-on deliberately contains no rendering DLL or duplicate shared atlas.
+Requires `Gaban_killasta-UnifiedUnlocks-1.6.1` and the large-profile settings fix. Upload/install the dependencies first. Keep both the base and this add-on enabled. Remove the old combined ApexTest package. The add-on deliberately contains no rendering DLL or duplicate shared atlas.
 
 ## Coverage and testing
 
@@ -20,3 +20,5 @@ Native fixtures and static integration checks pass. Broad live gameplay, pattern
 
 Artwork: Respawn Entertainment / Electronic Arts. Texture collection and conversion sources: [Snowy Snowtime](https://github.com/SnowySnowtime/snow_titanfallcamosystem). Full source links and the stable catalog are included in `sources/`.
 This project is AI-assisted. Third-party artwork and code retain their original ownership and notices.
+
+Package icon: AI-generated artwork created for this mod.
