@@ -8,7 +8,7 @@ Install through a mod manager. For manual installation, extract this ZIP into it
 
 ## Required base
 
-Requires `Gaban_killasta-UnifiedUnlocks-1.6.2`. The profile fix is included in this ZIP. Upload/install the dependencies first. Keep both the base and this add-on enabled. Remove the old combined ApexTest package. The add-on deliberately contains no rendering DLL or duplicate shared atlas.
+Requires `Gaban_killasta-UnifiedUnlocks-1.6.3`. The profile fix is included in this ZIP. Update UnifiedUnlocks before installing this version. Keep both the base and this add-on enabled. Remove the old combined ApexTest package. The add-on deliberately contains no rendering DLL or duplicate shared atlas.
 
 ## Coverage and testing
 
